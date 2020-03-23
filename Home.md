@@ -1,5 +1,6 @@
 ### Description
-The specification for WebAudioXML defines how to structure Audio objects in a hierarchical, modular way using XML. For integration in a web-based applica- tion, it requires WebAudioXML.js, a JavaScript li- brary that parses the XML and creates and con- nects all Web Audio nodes into a tree-like struc- ture, called an Audio Graph. The code is open source and freely available for download from GitHub (https://github.com/hanslindetorp/WebAudioXML).
+The specification for WebAudioXML defines how to structure Audio objects in a hierarchical, modular way using XML. For integration in a web-based applica- tion, it requires WebAudioXML.js, a JavaScript li- brary that parses the XML and creates and con- nects all Web Audio nodes into a tree-like struc- ture, called an Audio Graph. The code is open source and freely available for download from GitHub (https://github.com/hanslindetorp/WebAudioXML). There are also some DEMOs available at https://codepen.io/collection/DjaYkE?grid_type=list.
+
 
 ### Usage
 WebAudioXML is added to a web page using one line of HTML-code added to the <head>-element or at the end of the body. The ‘data-source’ attribute specifies the path to a WebAudioXML document.
@@ -24,16 +25,16 @@ The structure of the XML-data follows some basic rules. The root element is name
 ### Native WebAudio nodes and parameters
 Any valid Web Audio node can potentially be speci- fied using WebAudioXML. The name structure follows the Web Audio API specification. Currently, the fol- lowing nodes are implemented and tested: 
 
-* AudioBufferSourceNode
-* MediaStreamAudioSourceNode
-* BiquadFilterNode
-* ConvolverNode
-* DelayNode
-* DynamicsCompressorNode
-* GainNode
-* OscillatorNode
-* StereoPannerNode
-* WaveShaperNode
+* [[AudioBufferSourceNode|https://developer.mozilla.org/en-US/docs/Web/API/AudioBufferSourceNode]]
+* [[MediaStreamAudioSourceNode|https://developer.mozilla.org/en-US/docs/Web/API/MediaStreamAudioSourceNode]]
+* [[BiquadFilterNode|https://developer.mozilla.org/en-US/docs/Web/API/BiquadFilterNode]]
+* [[ConvolverNode|https://developer.mozilla.org/en-US/docs/Web/API/ConvolverNode]]
+* [[DelayNode|https://developer.mozilla.org/en-US/docs/Web/API/DelayNode]]
+* [[DynamicsCompressorNode|https://developer.mozilla.org/en-US/docs/Web/API/DynamicsCompressorNode]]
+* [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]]
+* [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode]]
+* [[StereoPannerNode|https://developer.mozilla.org/en-US/docs/Web/API/StereoPannerNode]]
+* [[WaveShaperNode|https://developer.mozilla.org/en-US/docs/Web/API/WaveShaperNode]]
 
 Any valid Web Audio parameters can be set using attributes. The following example shows an oscillator node with type set to ‘sawtooth’ and frequency set to 880 Hz.
 
