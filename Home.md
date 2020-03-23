@@ -1,1 +1,42 @@
-Welcome to the WebAudioXML wiki!
+### Description
+The specification for WebAudioXML defines how to structure Audio objects in a hierarchical, modular way using XML. For integration in a web-based applica- tion, it requires WebAudioXML.js, a JavaScript li- brary that parses the XML and creates and con- nects all Web Audio nodes into a tree-like struc- ture, called an Audio Graph. The code is open source and freely available for download from GitHub (https://github.com/hanslindetorp/WebAudioXML).
+
+### Usage
+WebAudioXML is added to a web page using one line of HTML-code added to the <head>-element or at the end of the body. The ‘data-source’ attribute specifies the path to a WebAudioXML document.
+
+```HTML
+<script src="WebAudioXML.js" data-source="audio.xml"></script>
+```
+The ‘data-source’ can be a relative path or an address pointing to a remote file. It is also possible to point to an embedded XML-element within the HTML-file using the ‘id’ attribute as an identifier.
+
+### XMLstructure
+The following shows the simplest configuration using only one OscillatorNode connected to the Web Audio destina- tion:
+
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<audio version="1.0">
+ <OscillatorNode></OscillatorNode>
+</audio>
+```
+
+The structure of the XML-data follows some basic rules. The root element is named <audio> and the other ele- ments can be either a valid Web Audio node, a Web Audio parameter or one of the following custom elements: mixer, chain, synth, voice, send, envelope or link. The following section describes the different elements in more detail.
+
+### Native WebAudio nodes and parameters
+Any valid Web Audio node can potentially be speci- fied using WebAudioXML. The name structure follows the Web Audio API specification. Currently, the fol- lowing nodes are implemented and tested: 
+
+* AudioBufferSourceNode
+* MediaStreamAudioSourceNode
+* BiquadFilterNode
+* ConvolverNode
+* DelayNode
+* DynamicsCompressorNode
+* GainNode
+* OscillatorNode
+* StereoPannerNode
+* WaveShaperNode
+
+Any valid Web Audio parameters can be set using attributes. The following example shows an oscillator node with type set to ‘sawtooth’ and frequency set to 880 Hz.
+
+```XML
+<OscillatorNode type="sawtooth" frequency="880"></OscillatorNode>
+```
