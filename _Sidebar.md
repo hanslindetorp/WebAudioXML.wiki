@@ -1,3 +1,6 @@
+* [[Introduction|Home]]
+* [[Demos]]
+***
 * [[Audio]]
 * [[Chain]]
 * [[Envelope]]
