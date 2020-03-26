@@ -5,16 +5,16 @@ If you build an app for a device that supports TouchEvents, there are plenty of 
 ```
 
 ### Standard TouchEvent properties
-* screenX
-* screenY
-* clientX
-* clientY
-* pageX
-* pageY
-* radiusX
-* radiusY
-* rotationAngle
-* force
+* [[screenX|https://developer.mozilla.org/en-US/docs/Web/API/Touch/screenX]]
+* [[screenY|https://developer.mozilla.org/en-US/docs/Web/API/Touch/screenY]]
+* [[clientX|https://developer.mozilla.org/en-US/docs/Web/API/Touch/clientX]]
+* [[clientY|https://developer.mozilla.org/en-US/docs/Web/API/Touch/clientY]]
+* [[pageX|https://developer.mozilla.org/en-US/docs/Web/API/Touch/pageX]]
+* [[pageY|https://developer.mozilla.org/en-US/docs/Web/API/Touch/pageY]]
+* [[radiusX|https://developer.mozilla.org/en-US/docs/Web/API/Touch/radiusX]]
+* [[radiusY|https://developer.mozilla.org/en-US/docs/Web/API/Touch/radiusY]]
+* [[rotationAngle|https://developer.mozilla.org/en-US/docs/Web/API/Touch/rotationAngle]]
+* [[force|https://developer.mozilla.org/en-US/docs/Web/API/Touch/force]]
 
 ### Additional properties available for WebAudioXML
 * relX - position relative to screen in percent
