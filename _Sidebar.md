@@ -1,6 +1,7 @@
 * [[Introduction|Home]]
 * [[Demos]]
 ***
+### Elements
 * [[Audio]]
 * [[Chain]]
 * [[Envelope]]
@@ -9,3 +10,7 @@
 * [[Send]]
 * [[Synth]]
 * [[Voice]]
+***
+### Interaction
+* [[Touch]]
+* [[Pointer]]
