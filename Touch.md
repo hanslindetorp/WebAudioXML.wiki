@@ -4,6 +4,7 @@ If you build an app for a device that supports TouchEvents, there are plenty of 
 <frequency follow="touch[0].relX" map="0, 100, 0, 20000"></frequency>
 ```
 
+### Standard TouchEvent properties
 * screenX
 * screenY
 * clientX
@@ -15,9 +16,10 @@ If you build an app for a device that supports TouchEvents, there are plenty of 
 * rotationAngle
 * force
 
-* relX
-* relY
-* moveX
-* moveY
-* moveRelX
-* moveRelY
+### Additional properties available for WebAudioXML
+* relX - position relative to screen in percent
+* relY - position relative to screen in percent
+* moveX - pixels moved since touchDown
+* moveY - pixels moved since touchDown
+* moveRelX - percent of screen moved since touchDown
+* moveRelY - percent of screen moved since touchDown
