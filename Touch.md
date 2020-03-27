@@ -21,5 +21,5 @@ If you build an app for a device that supports TouchEvents, there are plenty of 
 * relY - position relative to screen in percent
 * moveX - pixels moved since touchDown
 * moveY - pixels moved since touchDown
-* moveRelX - percent of screen moved since touchDown
-* moveRelY - percent of screen moved since touchDown
+* relMoveX - percent of screen moved since touchDown
+* relMoveY - percent of screen moved since touchDown
