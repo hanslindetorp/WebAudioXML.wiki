@@ -1,16 +1,20 @@
-* [[Introduction|Home]]
+* [[Home]]
 * [[Demos]]
 ***
 ### Elements
 * [[Audio]]
-* [[Chain]]
-* [[Envelope]]
-* [[Link]]
 * [[Mixer]]
+* [[Chain]]
 * [[Send]]
+* [[Envelope]]
 * [[Synth]]
 * [[Voice]]
+* [[Link]]
+***
+* [[Parameters]]
+* [[Routing]]
 ***
 ### Interaction
 * [[Touch]]
 * [[Pointer]]
+* [[Sequencer]]
