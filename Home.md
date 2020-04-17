@@ -24,7 +24,7 @@ ex. embedded XML:
 ```
 
 ### XMLstructure
-The following shows the simplest configuration using only one OscillatorNode connected to the Web Audio destina- tion:
+The following shows the simplest configuration using only one OscillatorNode connected to the Web Audio destination:
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -36,7 +36,7 @@ The following shows the simplest configuration using only one OscillatorNode con
 The structure of the XML-data follows some basic rules. The root element is named <audio> and the other elements can be either a valid Web Audio node, a Web Audio parameter or one of the following custom elements: mixer, chain, synth, voice, send, envelope or link. See the separate pages for comments on each element type.
 
 ### Native WebAudio nodes
-Any valid Web Audio node can potentially be speci- fied using WebAudioXML. The name structure follows the Web Audio API specification. Currently, the fol- lowing nodes are implemented and tested: 
+Any valid Web Audio node can potentially be specified using WebAudioXML. The name structure follows the Web Audio API specification. Currently, the following nodes are implemented and tested: 
 
 * [[AudioBufferSourceNode|https://developer.mozilla.org/en-US/docs/Web/API/AudioBufferSourceNode]]
 * [[MediaStreamAudioSourceNode|https://developer.mozilla.org/en-US/docs/Web/API/MediaStreamAudioSourceNode]]
