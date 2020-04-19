@@ -102,7 +102,7 @@ steps | scale | pitches
 0 1 | Chromatic | C C# D D# E F...
 0 2 3 | Diminished scale | C D Eb F F# G# A B C
 0 0.5 | Quarter Tone | 500 cents per interval
-0 2.04 3.86 4.98 7.02 8.84 10.88 12 | [[https://en.wikipedia.org/wiki/Just_intonation]] | C D E F G A B C (ish)
+0 2.04 3.86 4.98 7.02 8.84 10.88 12 | Just Intonation Major | C D E F G A B C (ish)
 
-
+Read more on just intonation: [[https://en.wikipedia.org/wiki/Just_intonation]]
 
