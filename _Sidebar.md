@@ -16,7 +16,7 @@
 * [[Connecting]]
 ***
 ### Interaction
-* [[Touch]]
 * [[Pointer]]
+* [[Touch]]
 * [[Sequencer]]
 * [[MIDI]]
