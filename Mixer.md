@@ -8,8 +8,7 @@ The mixer element mixes the output from all its child nodes to its output. It ac
     <OscillatorNode frequency="440"></OscillatorNode>
     <OscillatorNode frequency="220"></OscillatorNode>
   </Mixer>
-  <BiquadFilterNode frequency="500"></BiquadFilterNode>
 
 </audio>
 ```
-This example shows two oscillators mixed into one audio stream which is passed through a BiquadFilterNode before it's sent to the [[Audio]] elements main output.
+This example shows two oscillators mixed into one audio stream which is sent to the [[Audio]] elements main output. If you want to send the output of the mixer into another node before it's sent to the audio output, you need to use a [[Chain]] element.
