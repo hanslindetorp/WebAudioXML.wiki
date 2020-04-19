@@ -67,18 +67,16 @@ The example above maps the value linearly from 100 - 800 to 20 - 20000 which is 
 <frequency follow="relX" map="100, 800, 20, 20000, 2"></frequency>
 ```
 
-is mapped using the following formula where "x" refers to the incoming value of the variable:
+is mapped using the following formula where "x" refers to the relative (0-1) incoming value of the variable:
 
 ```javascript
 outputVal = Math.pow((x - 100)/(800-100), 2) * (20000-20) + 20;
 ```
 
-There is also an option for Math freaks to specify their own formulas (using x as the incoming value). In this case no input or output values are specified separately but the formula controls it completely.
-
-This example shows how to specify a formula that creates the same result as above using a Math formula only:
+There is also an option for Math freaks to specify their own formulas (using x as the relative (0-1) incoming value). The example below shows how to specify a formula that creates the same result as above using a Math formula instead of the number 2:
 
 ```XML
-<frequency follow="relX" map="Math.pow((x - 100)/700, 2) * 19980 + 20"></frequency>
+<frequency follow="relX" map="100, 800, 20, 20000, Math.pow(x, 2)"></frequency>
 ```
 
 
