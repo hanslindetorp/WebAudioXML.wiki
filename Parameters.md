@@ -46,7 +46,7 @@ document.addEventListener("scroll", e => {
 ```
 
 #### map
-For external variable to make sense in an audio application they typically need to be mapped from its value range to the target value range.  I.e. a variable that varies between 100 - 800 might need to be mapped to a parameter that should vary between 20-20000. The first four values in the "map"-attribute refers to:
+For external variable to make sense in an audio application they typically need to be mapped from its value range to the target value range.  I.e. a variable that varies between 0 - 100 might need to be mapped to a parameter that should vary between 20-20000. The first four values in the "map"-attribute refers to:
 
 1. Minimum input value
 2. Maximum input value
@@ -56,30 +56,40 @@ For external variable to make sense in an audio application they typically need 
 If the Minimum and maximum input values are swapped, an inverted mapping will happen.
 
 ```XML
-<frequency follow="relX" map="100, 800, 20, 20000"></frequency>
+<frequency follow="relX" map="0, 100, 20, 20000"></frequency>
 ```
 "relX" is one of WebAudioXML's built-in [[Variables]] referring to the relative X-position (in percent) of the pointer (relative to the screen or to a specified HTML element).
 
 ##### Linear or exponential
-The example above maps the value linearly from 100 - 800 to 20 - 20000 which is not always preferred. Therefor a fifth value can be added to the "map"-parameter to control the exponential curve used to map the values. If set to a number, that number will be used as an exponent. This means that:
+The example above maps the value linearly from 0 - 100 to 20 - 20000 which is not always preferred. Therefor a fifth value can be added to the "map"-parameter to control the exponential curve used to map the values. If set to a number, that number will be used as an exponent. This means that:
 
 ```XML
-<frequency follow="relX" map="100, 800, 20, 20000, 2"></frequency>
+<frequency follow="relX" map="0, 100, 20, 20000, 2"></frequency>
 ```
 
 is mapped using the following formula where "x" refers to the relative (0-1) incoming value of the variable:
 
 ```javascript
-outputVal = Math.pow((x - 100)/(800-100), 2) * (20000-20) + 20;
+outputVal = Math.pow(x/100, 2) * (20000-20) + 20;
 ```
 
 There is also an option for Math freaks to specify their own formulas (using x as the relative (0-1) incoming value). The example below shows how to specify a formula that creates the same result as above using a Math formula instead of the number 2:
 
 ```XML
-<frequency follow="relX" map="100, 800, 20, 20000, Math.pow(x, 2)"></frequency>
+<frequency follow="relX" map="0, 100, 20, 20000, Math.pow(x, 2)"></frequency>
 ```
 
 
 
 #### steps
-In some cases i.e. frequency, it would make sense to snap the value to steps. This is achieved by using the steps attribute. The following example maps the incoming value (relative X position of the pointer) to a frequency which is snapped to scale steps according to C major scale between the MIDI note values between 60 to 84 (middle C + octaves)
+In some cases i.e. frequency, it would make sense to snap the value to steps. This is achieved by using the steps attribute. The following example maps the incoming value (relative X position of the pointer) to a frequency which is snapped to scale steps according to C major scale between the MIDI note values between 60 to 84 (middle C + 2 octaves):
+
+```XML
+<frequency follow="relX" map="0, 100, 36, 72, MIDI" steps="0 2 4 5 7 9 11 12"></frequency>
+```
+In this case, the fifth value of the "map"-attribute is used to indicate that the output value shall be converted from MIDI note values to frequency values.
+There are many creative ways to use steps to create your own scales. Here are some:
+
+
+
+
