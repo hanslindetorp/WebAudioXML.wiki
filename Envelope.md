@@ -8,3 +8,18 @@ The max attribute specifies the maximum level of the output of the Envelope. It 
  
 ### trig
 An envelope has to be triggered to work. The triggering is controlled differently depending on the context of the Envelope. If is used within a [[Synth]] element it's automatically triggered by incoming events to the [[Synth]]. It can be either from a virtual keyboard on the screen or an incoming [[MIDI]] event. If not used in a [[Synth]] (i.e. if the sound is triggered from touch events or events triggered from an event in another object (like a game) it has to be specified using the "trig" attribute. WebAudioXML has built in triggers for "mouse", "pointer" and "touch".
+
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<Audio version="1.0" timeUnit="ms">
+  <Chain>
+    <OscillatorNode></OscillatorNode>
+    <GainNode>
+      <gain>
+        <envelope ADSR="10, 100, 40, 100" trig="touch"></envelope>
+      </gain>
+    </GainNode>
+  </Chain >
+</Audio>
+```
+This example shows an OscillatorNode connected through a GainNode 
