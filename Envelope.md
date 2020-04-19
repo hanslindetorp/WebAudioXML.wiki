@@ -1,7 +1,7 @@
 The Envelope element acts as a typical [[Envelope|https://en.wikipedia.org/wiki/Envelope_(music)]] in a synthesizer. Currently it supports the standard ADSR parameters. It has to be placed INSIDE a [[Parameter]] to make sense. It has the following attributes:
 
 ### ADSR
-Attack, Decay, Sustain, Release values to control the value of a [[Parameter]] over time. The time values for attack, decay and release are default using seconds as unit, but it can be set using the "timeUnit" attribute i.e. on the topmost [[Audio]] element. The sustain value is referring to the "max" attribute in percent. I.e. if thee sustain is set to "20", the sustain level will be 20% of whatever value the "max" attribute is set to.
+Attack, Decay, Sustain, Release values to control the value of a [[Parameter]] over time. The time values for attack, decay and release are default using seconds as unit, but it can be set using the "timeUnit" attribute i.e. on the topmost [[Audio]] element. The sustain value is referring to the "max" attribute in percent. I.e. if thee sustain is set to "20", the sustain level will be 20% of whatever value the "max" attribute is set to. ADSR values can be either comma- or space separated.
 
 ### max
 The max attribute specifies the maximum level of the output of the Envelope. It is the value reached after the attack time has passed. It is also the level referred to by the sustain level. Se above.
@@ -16,10 +16,11 @@ An envelope has to be triggered to work. The triggering is controlled differentl
     <OscillatorNode></OscillatorNode>
     <GainNode>
       <gain>
-        <envelope ADSR="10, 100, 40, 100" trig="touch"></envelope>
+        <Envelope ADSR="10 100 40 100" max="1" trig="touch"></Envelope>
       </gain>
     </GainNode>
   </Chain >
 </Audio>
 ```
-This example shows an OscillatorNode connected through a GainNode 
+This example shows an [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode]] connected through a [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]] whose output is connected to [[Chain]] element which is connected to the [[Audio]] main output.
+The [[gain|https://developer.mozilla.org/en-US/docs/Web/API/GainNode/gain]] property of the [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]] is controlled by the Envelope. The Envelopes ADSR attribute values are set using milliseconds because it inherits the "timeUnit" attribute from the the [[Audio]] element. The max value of the Envelope is set to "1" to make the Envelope control the gain value between 0 - 1. The trig attribute is set to "touch" to make the Envelope trig the attack and decay on any touchstart event and wait on the sustain level until a touchend is happening.
