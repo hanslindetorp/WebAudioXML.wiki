@@ -2,10 +2,48 @@ The Synth element is a container with [[Voice]] elements. It is used to respond 
 The Synth element does not make any sound until it receives an incoming event. If it contains [[Envelope]] elements controlling a [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]] it will use them to trig sounds. If there are no [[Envelope]] elements inside the [[Voice]] it will turn on and off the gain of the [[Voice]] element when receiving Note On and Note Off events.
 The Synth element sends the incoming MIDI notes to all subsequent elements with the "follow" attribute set to "MIDI" which makes it possible to control the frequency of an [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode]] to match the played MIDI note.
 
+The Synth element can have the following attributes:
+
+### follow
+The "follow"-attribute is the key to make the Synth react to events. It is specified with three comma (or space) separated values:
+
+1. The CSS-selector used to target the object to listen for
+2. The event name used by the target object
+3. The name of the property for the event object sent to the objects eventListener
+
+index.html:
+```HTML
+...
+<webaudio-keyboard keys="25" min="48" width="660" height="250"></webaudio-keyboard>
+<script src="https://g200kg.github.io/webaudio-controls/webaudio-controls.js" ></script>
+...
+```
+
+WebAudioXML:
+```XML
+...
+<Synth follow="webaudio-keyboard, change, e.note"></Synth>
+...
+```
+The first follow-value in this example uses the CSS-selector "webaudio-keyboard" to target the webaudio-keyboard HTML element. (webaudio-keyboard is a custom HTML-element in the [[webaudio-control|https://g200kg.github.io/webaudio-controls/webaudio-controls.js]]-library. 
+The second value is set to "change" to be triggered by the "webaudio-keyboard" elements change-event.
+The third value is set to "e.note" (it's possible to use either "e" or "event" as the keyword) to read the "note"-property of the event sent to the eventListener. This means that the example above results in the following javascript to be executed by WebAudioXML:
+
+```javascript
+document.querySelector("webaudio-keyboard").addEventListener("change" e => {
+  webAudioXML.querySelector("Synth").play(e.note);
+});
+
+### voices
+The maximum number of [[Voice]]es of the Synth. The more [[Voice]]es, the more CPU required.
+
+### gain
+Controls the overall output volume of the Synth. 
+
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <Audio version="1.0" timeUnit="ms">
-  <Synth follow="webaudio-keyboard, change, e.note" voices="1">
+  <Synth follow="webaudio-keyboard, change, e.note" voices="8">
     <Voice>
 
       <Chain>
@@ -25,4 +63,5 @@ The Synth element sends the incoming MIDI notes to all subsequent elements with 
 </Audio>
 ```
 
-This example shows a Synth with one [[Voice]] element that contains a [[Chain]] element. This [[Chain]] contains an [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode]] connected through a [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]]. The frequency of the [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode]] is following the incoming MIDI events and the [[Envelope]] controlling the gain property of the [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]] is triggered by the incoming Note on and Note Off events.
+This example shows a 8-note polyphonic Synth with one [[Voice]] element used to make the sound for all events received by the Synth (read more about the [[Voice]] element in its separate page). The "follow"-attribute is set to listen to the event "change" on the WebAudioXML-keyboard HTML element. It reads the "note"-property of the event-object to retrieve the MIDI-note played by the keyboard. This setup uses the webaudio-keyboard element provided by [[webaudio-controls|https://github.com/g200kg/webaudio-controls]].
+If [[MIDI]] in is activated for the webaudio-keyboard, it will be passed into WebAudioXML as well.
