@@ -19,3 +19,4 @@
 * [[Touch]]
 * [[Pointer]]
 * [[Sequencer]]
+* [[MIDI]]
