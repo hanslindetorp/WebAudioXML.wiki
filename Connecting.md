@@ -18,6 +18,6 @@ In this way, it's possible to create a feedback loop in a delay:
   <DelayNode delayTime="500" maxDelayTime="2000"></DelayNode>
   <GainNode gain="-3dB"></GainNode>
   <BiquadFilterNode frequency="20000"></BiquadFilterNode>
-  <send output="#delay"></send>
+  <Send output="#delay"></Send>
 </Chain>
 ```
