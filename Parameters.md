@@ -1,4 +1,4 @@
-All [[parameters|https://developer.mozilla.org/en-US/docs/Web/API/AudioParam]] specified by [[Web Audio API|https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API]] can be set and controlled by WebAudioXML. The available parameters depends on the actual [[Web Audio Node|https://developer.mozilla.org/en-US/docs/Web/API/AudioNode]] type. Please refer to the [[Web Audio API|https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API]] documentation for details.
+All [[parameters|https://developer.mozilla.org/en-US/docs/Web/API/AudioParam]] specified by [[Web Audio API|https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API]] can be set and controlled by WebAudioXML. The available parameters for a specific element depends on the actual [[Web Audio Node|https://developer.mozilla.org/en-US/docs/Web/API/AudioNode]] type. Please refer to the [[Web Audio API|https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API]] documentation for details.
 
 #### Units
 All values uses the same units as specified by the [[Web Audio API|https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API]] documentation. I.e. time values are specified in seconds, gain values are ranging between 0 - 1, frequency are specified in Hz etc. There are some possibilities to override this behavior:
@@ -82,14 +82,27 @@ There is also an option for Math freaks to specify their own formulas (using x a
 
 
 #### steps
-In some cases i.e. frequency, it would make sense to snap the value to steps. This is achieved by using the steps attribute. The following example maps the incoming value (relative X position of the pointer) to a frequency which is snapped to scale steps according to C major scale between the MIDI note values between 60 to 84 (middle C + 2 octaves):
+In some cases i.e. frequency, it would make sense to snap the value to steps. This is achieved by using the steps attribute with comma- or space separated values. The following example maps the incoming value (relative X position of the pointer) to a frequency which is snapped to scale steps according to C major scale between the MIDI note values between 60 to 84 (middle C + 2 octaves):
 
 ```XML
-<frequency follow="relX" map="0, 100, 36, 72, MIDI" steps="0 2 4 5 7 9 11 12"></frequency>
+<frequency follow="relX" map="0, 100, 60, 84, MIDI" steps="0 2 4 5 7 9 11 12"></frequency>
 ```
-In this case, the fifth value of the "map"-attribute is used to indicate that the output value shall be converted from MIDI note values to frequency values.
-There are many creative ways to use steps to create your own scales. Here are some:
+In this case, the fifth value of the "map"-attribute is used to indicate that the output value shall be converted from MIDI note values to frequency values. The values in the "steps"-attributes are the offsets in semitones from the minimum output value. The last value is the distance from the minimum output value where the where the values are repeated. In this example the last value is "12" which indicate that the offset pattern "0 2 4 5 7 9 11" is repeated each 12th semitone between the values 60 - 84. 
+There are many creative ways to use steps to make up your own scales. Here are some:
 
+
+steps | scale | pitches
+----- | ----- | -------
+0 2 4 5 7 9 11 12 | Major | C D E F G A B C
+0 2 3 5 7 8 10 12 | Aeolic Minor | C D Eb F G Ab Bb C
+0 2 4 7 9 12 | Pentatonic Major | C D E G A C
+0 3 5 7 10 12 | Pentatonic Minor | C Eb F G Bb C
+0 3 5 6 7 10 12 | Minor Blues | C Eb F F# G Bb C
+0 2 | Whole Tone | C D E F# G#...
+0 1 | Chromatic | C C# D D# E F...
+0 2 3 | Diminished scale | C D Eb F F# G# A B C
+0 0.5 | Quarter Tone | 500 cents per interval
+0 2.04 3.86 4.98 7.02 8.84 10.88 12 | [[Just Intonation Major|https://en.wikipedia.org/wiki/Just_intonation]] | C D E F G A B C (ish)
 
 
 
