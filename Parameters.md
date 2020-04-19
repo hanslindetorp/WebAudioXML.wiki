@@ -28,7 +28,7 @@ This creates an [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/AP
 Any [[parameter|https://developer.mozilla.org/en-US/docs/Web/API/AudioParam]] in WebAudioXML can be controlled dynamically and linked to a variable change in an external object. WebAudioXML creates a variable watcher that notifies and updates the [[WebAudio parameter|https://developer.mozilla.org/en-US/docs/Web/API/AudioParam]] accordingly when changed. There are three key attributes to control this behavior:
 
 #### follow
-The follow-attributes specifies a variable that should be watched and followed. There are built in Variables for easy integration with [[Mouse]], [[Pointer]], [[Touch]], [[DeviceOrientation]] and [[DeviceMotion]]. It's also possible to refer to a custom variable that is set by an external javascript function using the following syntax:
+The follow-attributes specifies a variable that should be watched and followed. There are built in Variables for easy integration with [[Mouse]], [[Pointer]], [[Touch]] and [[DeviceOrientation]]. It's also possible to refer to a custom variable that is set by an external javascript function using the following syntax:
 ```javascript
 webAudioXML.setVariable(variableName, value);
 ```
