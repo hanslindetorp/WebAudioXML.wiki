@@ -28,7 +28,7 @@ This creates an [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/AP
 Any [[parameter|https://developer.mozilla.org/en-US/docs/Web/API/AudioParam]] in WebAudioXML can be controlled dynamically and linked to a variable change in an external object. WebAudioXML creates a variable watcher that notifies and updates the [[WebAudio parameter|https://developer.mozilla.org/en-US/docs/Web/API/AudioParam]] accordingly when changed. There are three key attributes to control this behavior:
 
 #### follow
-The follow-attributes specifies a [[variable|Variables]] that should be watched and followed. There are built in [[Variables]] for easy integration with [[Mouse]], [[Pointer]], [[Touch]], [[DeviceOrientation]] and [[DeviceMotion]]. It's also possible to refer to a custom variable that is set by an external javascript function using the following syntax:
+The follow-attributes specifies a variable that should be watched and followed. There are built in Variables for easy integration with [[Mouse]], [[Pointer]], [[Touch]], [[DeviceOrientation]] and [[DeviceMotion]]. It's also possible to refer to a custom variable that is set by an external javascript function using the following syntax:
 ```javascript
 webAudioXML.setVariable(variableName, value);
 ```
@@ -58,7 +58,7 @@ If the Minimum and maximum input values are swapped, an inverted mapping will ha
 ```XML
 <frequency follow="relX" map="0, 100, 20, 20000"></frequency>
 ```
-"relX" is one of WebAudioXML's built-in [[Variables]] referring to the relative X-position (in percent) of the pointer (relative to the screen or to a specified HTML element).
+"relX" is one of WebAudioXML's built-in variables referring to the relative X-position (in percent) of the pointer (relative to the screen or to a specified HTML element).
 
 ##### Linear or exponential
 The example above maps the value linearly from 0 - 100 to 20 - 20000 which is not always preferred. Therefor a fifth value can be added to the "map"-parameter to control the exponential curve used to map the values. If set to a number, that number will be used as an exponent. This means that:
