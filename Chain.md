@@ -2,11 +2,11 @@ The Chain element connects all its child elements in a serial way, just like a c
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
-<audio version="1.0" timeUnit="ms">
+<Audio version="1.0" timeUnit="ms">
   <Chain gain="-3dB">
     <OscillatorNode></OscillatorNode>
     <BiquadFilterNode frequency="500"></BiquadFilterNode>
   </Chain>
-</audio>
+</Audio>
 ```
 This example shows an oscillator sent trough a BiquadFilterNode. The output of the BiquadFilterNode is connected to the Chain element, which is set to reduce the gain with 3dB before the audio passes to the [[Audio]] elements main output.
