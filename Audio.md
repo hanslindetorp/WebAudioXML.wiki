@@ -2,7 +2,7 @@ The audio element is the mandatory root element of any WebAudioXML document. It 
 
 This example sets the master volume to -6dB and make all child nodes refer to time using milliseconds.
 ```XML
-<audio version="1.0" gain="-10dB" timeUnit="ms">
+<Audio version="1.0" gain="-10dB" timeUnit="ms">
 ...
-</audio>
+</Audio>
 ```
