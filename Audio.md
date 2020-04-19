@@ -3,7 +3,9 @@ The output from all child nodes within an audio element are mixed into the maste
 
 This example sets the master volume to -6dB and make all child nodes refer to time using milliseconds.
 ```XML
+<?xml version="1.0" encoding="UTF-8"?>
 <Audio version="1.0" gain="-10dB" timeUnit="ms">
-...
+  <OscillatorNode><<OscillatorNode>
 </Audio>
 ```
+This example shows an Audio element containing one oscillator. 
