@@ -25,3 +25,34 @@ The attribute of an XML element sets the corresponding parameter for that [[Web 
 This creates an [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode]] with its frequency set to 880Hz.
 
 ### Dynamic value
+Any [[parameter|https://developer.mozilla.org/en-US/docs/Web/API/AudioParam]] in WebAudioXML can be controlled dynamically and linked to a variable change in an external object. WebAudioXML creates a variable watcher that notifies and updates the [[WebAudio parameter|https://developer.mozilla.org/en-US/docs/Web/API/AudioParam]] accordingly when changed. There are three key attributes to control this behavior:
+
+#### follow
+The follow-attributes specifies a [[variable|Variables]] that should be watched and followed. There are built in [[Variables]] for easy integration with [[Mouse]], [[Pointer]], [[Touch]], [[DeviceOrientation]] and [[DeviceMotion]]. It's also possible to refer to a custom variable that is set by an external javascript function using the following syntax:
+```javascript
+webAudioXML.setVariable(variableName, value);
+```
+Finally the follow attribute can be specified to create an eventListener that makes the [[WebAudio parameter|https://developer.mozilla.org/en-US/docs/Web/API/AudioParam]] update according to a event value sent to a listener in any object (that supports. the addEventListener() method)
+
+```XML
+<frequency follow="document, scroll, e.target.scrollTop"></frequency> 
+```
+This example adds an eventListener to the documents "scroll"-event and sets the frequency to the scrollTop value of the document body by performing the following javascript:
+
+```javascript
+document.addEventListener("scroll", e => {
+  webAudioXML.querySelector(theTargetParameterElement).value = e.target.scrollTop;
+});
+```
+
+#### map
+For external variable to make sense in an audio application they typically need to be mapped from its value range to the target value range.  I.e. a variable that varies between 0 - 10 might need to be mapped to a parameter that should vary between 20-20000:
+
+```XML
+<frequency follow="customVariable" map="0, 10, 20, 20000"></frequency>
+```
+
+##### Linear or exponential
+The example above maps the value linearly from 0 - 10 to 20 - 20000 which is not always preferred. Therefor a fifth value can be added to control the exponential curve used to map the values. If set to a number, that number will be used as an exponent 
+
+#### steps
