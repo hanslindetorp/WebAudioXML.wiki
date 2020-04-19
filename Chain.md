@@ -1,0 +1,1 @@
+The Chain element connects all its child elements.
