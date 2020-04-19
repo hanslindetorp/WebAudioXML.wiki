@@ -25,9 +25,9 @@ WebAudioXML:
 <Synth follow="webaudio-keyboard, change, e.note"></Synth>
 ...
 ```
-The first follow-value in this example uses the [[CSS-selector|https://www.w3schools.com/cssref/css_selectors.asp]] "webaudio-keyboard" to target the webaudio-keyboard HTML element. (webaudio-keyboard is a custom HTML-element in the [[webaudio-control|https://g200kg.github.io/webaudio-controls/webaudio-controls.js]]-library. 
-The second value is set to "change" to be triggered by the "webaudio-keyboard" elements change-event.
-The third value is set to "e.note" (it's possible to use either "e" or "event" as the keyword) to read the "note"-property of the event sent to the eventListener. This means that the example above results in the following javascript to be executed by WebAudioXML:
+1. The first follow-value in this example uses the [[CSS-selector|https://www.w3schools.com/cssref/css_selectors.asp]] "webaudio-keyboard" to target the webaudio-keyboard HTML element. (webaudio-keyboard is a custom HTML-element in the [[webaudio-control|https://g200kg.github.io/webaudio-controls/webaudio-controls.js]]-library. 
+2. The second value is set to "change" to be triggered by the "webaudio-keyboard" elements change-event.
+3. The third value is set to "e.note" (it's possible to use either "e" or "event" as the keyword) to read the "note"-property of the event sent to the eventListener. This means that the example above results in the following javascript to be executed by WebAudioXML:
 
 ```javascript
 document.querySelector("webaudio-keyboard").addEventListener("change" e => {
@@ -40,6 +40,9 @@ The maximum number of [[Voice]]es of the Synth. The more [[Voice]]es, the more C
 
 ### gain
 Controls the overall output volume of the Synth. 
+
+
+## Example
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
