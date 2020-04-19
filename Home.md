@@ -5,7 +5,7 @@ WebAudioXML is a javascript library that makes it possible to create Web Audio a
 
 
 ### Installation
-WebAudioXML is added to a web page using one line of HTML-code added to the <head>-element or at the end of the <body>. The ‘data-source’ attribute specifies the path to a WebAudioXML document.
+WebAudioXML is added to a web page using one line of HTML-code added to the head element or at the end of the body. The ‘data-source’ attribute specifies the path to a WebAudioXML document.
 
 ex. external file:
 
