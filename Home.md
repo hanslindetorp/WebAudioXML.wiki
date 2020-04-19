@@ -58,3 +58,6 @@ Any valid Web Audio parameters can be set using attributes. The following exampl
  <OscillatorNode type="sawtooth" frequency="880"></OscillatorNode>
 </Audio>
 ```
+
+### Syntax
+All codenames and attributes are case-insensitive, but all examples use a recommended way of specifying them and are guided by the standard set by WebAudioAPI. To be honest, I would rather have used a case-sensitive implementation but I wanted to support embedded XML inside and HTML-document which is converting the names to uppercase in an inconsistent manner between different browsers. 
