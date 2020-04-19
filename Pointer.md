@@ -1,0 +1,1 @@
+[[Pointer Events|https://developer.mozilla.org/en-US/docs/Web/API/PointerEvent]] are automatically recognized by WebAudioXML. If the current platform does not support the [[Pointer Events|https://developer.mozilla.org/en-US/docs/Web/API/PointerEvent]], it falls back on [[Mouse Event|https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent]].
