@@ -23,4 +23,6 @@ The Synth element sends the incoming MIDI notes to all subsequent elements with 
     </Voice>
   </Synth>
 </Audio>
+```
+
 This example shows a Synth with one [[Voice]] element that contains a [[Chain]] element. This [[Chain]] contains an [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode]] connected through a [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]]. The frequency of the [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode]] is following the incoming MIDI events and the [[Envelope]] controlling the gain property of the [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]] is triggered by the incoming Note on and Note Off events.
