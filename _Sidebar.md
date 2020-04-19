@@ -12,11 +12,11 @@
 * [[Link]]
 ***
 * [[Parameters]]
-* [[Variables]]
 * [[Connecting]]
 ***
 ### Interaction
 * [[Pointer]]
 * [[Touch]]
+* [[Custom]]
 * [[Sequencer]]
 * [[MIDI]]
