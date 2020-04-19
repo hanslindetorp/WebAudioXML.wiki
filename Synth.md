@@ -7,7 +7,7 @@ The Synth element can have the following attributes:
 ### follow
 The "follow"-attribute is the key to make the Synth react to events. It is specified with three comma (or space) separated values:
 
-1. The CSS-selector used to target the object to listen for
+1. The [[CSS-selector|https://www.w3schools.com/cssref/css_selectors.asp]] used to target the object to listen for
 2. The event name used by the target object
 3. The name of the property for the event object sent to the objects eventListener
 
@@ -25,7 +25,7 @@ WebAudioXML:
 <Synth follow="webaudio-keyboard, change, e.note"></Synth>
 ...
 ```
-The first follow-value in this example uses the CSS-selector "webaudio-keyboard" to target the webaudio-keyboard HTML element. (webaudio-keyboard is a custom HTML-element in the [[webaudio-control|https://g200kg.github.io/webaudio-controls/webaudio-controls.js]]-library. 
+The first follow-value in this example uses the [[CSS-selector|https://www.w3schools.com/cssref/css_selectors.asp]] "webaudio-keyboard" to target the webaudio-keyboard HTML element. (webaudio-keyboard is a custom HTML-element in the [[webaudio-control|https://g200kg.github.io/webaudio-controls/webaudio-controls.js]]-library. 
 The second value is set to "change" to be triggered by the "webaudio-keyboard" elements change-event.
 The third value is set to "e.note" (it's possible to use either "e" or "event" as the keyword) to read the "note"-property of the event sent to the eventListener. This means that the example above results in the following javascript to be executed by WebAudioXML:
 
@@ -33,6 +33,7 @@ The third value is set to "e.note" (it's possible to use either "e" or "event" a
 document.querySelector("webaudio-keyboard").addEventListener("change" e => {
   webAudioXML.querySelector("Synth").play(e.note);
 });
+```
 
 ### voices
 The maximum number of [[Voice]]es of the Synth. The more [[Voice]]es, the more CPU required.
