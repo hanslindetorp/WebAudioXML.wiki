@@ -17,7 +17,7 @@ The ‘data-source’ can be a relative path or an address pointing to a remote 
 ex. embedded XML:
 ```HTML
 <xml id="WebAudioXML">
-  <audio version="1.0"></audio>
+  <Audio version="1.0"></Audio>
 </xml>
 
 <script src="WebAudioXML.js" data-source="#WebAudioXML"></script>
@@ -54,7 +54,7 @@ Any valid Web Audio parameters can be set using attributes. The following exampl
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
-<audio version="1.0">
+<Audio version="1.0">
  <OscillatorNode type="sawtooth" frequency="880"></OscillatorNode>
-</audio>
+</Audio>
 ```
