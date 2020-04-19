@@ -1,0 +1,1 @@
+All mouse interactions are received by the [[Pointer]] object.
