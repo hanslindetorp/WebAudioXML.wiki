@@ -8,9 +8,22 @@ WebAudioXML is a javascript library that makes it possible to create Web Audio a
 WebAudioXML is added to a web page using one line of HTML-code added to the <head>-element or at the end of the <body>. The ‘data-source’ attribute specifies the path to a WebAudioXML document.
 
 ex. external file:
+
+index.html
 ```HTML
 <script src="WebAudioXML.js" data-source="audio.xml"></script>
 ```
+
+audio.xml
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<audio version="1.0" timeUnit="ms">
+  <Mixer gain="-3dB">
+    <OscillatorNode></OscillatorNode>
+  </Mixer>
+</audio>
+```
+
 
 The ‘data-source’ can be a relative path or an address pointing to a remote file. It is also possible to point to an embedded XML-element within the HTML-file using the ‘id’ attribute as an identifier.
 
@@ -22,6 +35,7 @@ ex. embedded XML:
 
 <script src="WebAudioXML.js" data-source="#WebAudioXML"></script>
 ```
+In this guide, all examples will show the syntax using the external file structure. The only differens is that the embedded structures requires the xml element to surround the [[Audio]] element while in the external document structure, the [[Audio]] element is the root element of the document.
 
 ### XMLstructure
 The following shows the simplest configuration using only one OscillatorNode connected to the Web Audio destination:
