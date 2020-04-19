@@ -1,4 +1,4 @@
-The mixer element mixes the output from all its child nodes to its output. It acts like a master fader in a traditional mixer and can sum all channels. It can also be a very little mixer, i.e. mixing the output from two oscillators in a synthesizer before they are passed into a filter. The mixer element is actually just a WebAudio [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]] and can therefor have its gain-property set like this:
+The mixer element mixes the output from all its child elements to its output. It acts like a master fader in a traditional mixer and can sum all channels. It can also be a very little mixer, i.e. mixing the output from two oscillators in a synthesizer before they are passed into a filter. The mixer element is actually just a WebAudio [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]] and can therefor have its gain-property set like this:
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -11,4 +11,4 @@ The mixer element mixes the output from all its child nodes to its output. It ac
 
 </audio>
 ```
-This example shows two oscillators mixed into one audio stream which is sent to the [[Audio]] elements main output. If you want to send the output of the mixer into another node before it's sent to the audio output, you need to use a [[Chain]] element.
+This example shows two oscillators mixed into one audio stream which is sent to the [[Audio]] elements main output. If you want to send the output of the mixer into another element before it's sent to the audio output, you need to use a [[Chain]] element.
