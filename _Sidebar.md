@@ -11,7 +11,8 @@
 * [[Voice]]
 * [[Link]]
 ***
-* [[Parameter]]
+* [[Parameters]]
+* [[Variables]]
 * [[Connecting]]
 ***
 ### Interaction
