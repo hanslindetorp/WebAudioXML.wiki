@@ -12,7 +12,7 @@
 * [[Link]]
 ***
 * [[Parameters]]
-* [[Routing]]
+* [[Connecting]]
 ***
 ### Interaction
 * [[Touch]]
