@@ -1,7 +1,7 @@
-The Envelope element acts as a typical [[Envelope|https://en.wikipedia.org/wiki/Envelope_(music)]] in a synthesizer. Currently it supports the standard ADSR parameters. It has to be placed INSIDE a [[Parameter]] to make sense. It has the following attributes:
+The Envelope element acts as a typical [[Envelope|https://en.wikipedia.org/wiki/Envelope_(music)]] in a synthesizer. Currently it supports the standard ADSR parameters. It has to be placed INSIDE a [[parameter|Parameters]] to make sense. It has the following attributes:
 
 ### ADSR
-Attack, Decay, Sustain, Release values to control the value of a [[Parameter]] over time. The time values for attack, decay and release are default using seconds as unit, but it can be set using the "timeUnit" attribute i.e. on the topmost [[Audio]] element. The sustain value is referring to the "max" attribute in percent. I.e. if thee sustain is set to "20", the sustain level will be 20% of whatever value the "max" attribute is set to. ADSR values can be either comma- or space separated.
+Attack, Decay, Sustain, Release values to control the value of a [[parameter|Parameters]] over time. The time values for attack, decay and release are default using seconds as unit, but it can be set using the "timeUnit" attribute i.e. on the topmost [[Audio]] element. The sustain value is referring to the "max" attribute in percent. I.e. if thee sustain is set to "20", the sustain level will be 20% of whatever value the "max" attribute is set to. ADSR values can be either comma- or space separated.
 
 ### max
 The max attribute specifies the maximum level of the output of the Envelope. It is the value reached after the attack time has passed. It is also the level referred to by the sustain level. Se above.
