@@ -4,7 +4,7 @@ The output from all child elements within an audio element are mixed into the ma
 This example sets the master volume to -6dB and make all child elements refer to time using milliseconds.
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
-<Audio version="1.0" gain="-10dB" timeUnit="ms">
+<Audio version="1.0" gain="-10dB" timeUnit="ms" interaction="#touchArea">
   <OscillatorNode><<OscillatorNode>
 </Audio>
 ```
