@@ -26,4 +26,4 @@ If you build an app for a device that supports TouchEvents, there are plenty of 
 * relMoveX - percent of a specified element or the screen moved since touchDown
 * relMoveY - percent of a specified element or the screen moved since touchDown
 
-The relX, relY, relMoveX and relMoveY the variables refers to a specified element or the whole screen in percent. This element can be specified in the "interaction"-attribute for the [[Audio]] element or to the whole screen if not specified.
+The relX, relY, relMoveX and relMoveY the variables refers to a specified element or the whole screen in percent. This element can be specified in the "interactionArea"-attribute for the [[Audio]] element or to the whole screen if not specified.
