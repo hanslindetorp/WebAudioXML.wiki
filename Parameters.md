@@ -73,7 +73,7 @@ is mapped using the following formula where "x" refers to the relative (0-1) inc
 outputVal = Math.pow(x/100, 2) * (20000-20) + 20;
 ```
 
-There is also an option for Math freaks to specify their own formulas (using x as the relative (0-1) incoming value). The example below shows how to specify a formula that creates the same result as above using a Math formula instead of the number 2:
+There is also an option to specify a custom formula (using x as the relative (0-1) incoming value). The example below shows how to specify a formula that creates the same result as above using a Math formula instead of the number 2:
 
 ```XML
 <frequency follow="relX" map="0, 100, 20, 20000, Math.pow(x, 2)"></frequency>
@@ -106,3 +106,5 @@ steps | scale | pitches
 
 Read more on just intonation: [[https://en.wikipedia.org/wiki/Just_intonation]]
 
+#### Delay
+There is also a way of specifying a delay after which the property follows the variable. One useful posibility for this is to let a gesture (with i.e. relX and relY) be used for some properties in real time and some with a delay causing a echo effect for the actual gesture but the audio data is possibly changed in different ways the first and the second time.
