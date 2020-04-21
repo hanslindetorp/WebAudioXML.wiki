@@ -21,3 +21,5 @@
 * [[Custom|Custom Variables]]
 * [[Sequencer]]
 * [[MIDI]]
+***
+[[Javascript API]]
