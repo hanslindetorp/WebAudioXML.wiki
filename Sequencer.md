@@ -3,7 +3,7 @@ There is a very rudimentary event sequencer build into WebAudioXML. It's availab
 Method | Description 
 ------ | ----------- 
 webAudioXML.addSequence(events, [name])|Adds an eventList in JSON-format to WebAudioXML
-weAudioXML.getSequence([name])|Returns the stored Sequence Object
+webAudioXML.getSequence([name])|Returns the stored Sequence Object
 webAudioXML.play()|Plays stored sequence
 webAudioXML.copyLastGesture()|Returns a Sequence Object with the events for last Pointer swipe
 
