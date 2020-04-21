@@ -9,6 +9,10 @@ The max attribute specifies the maximum level of the output of the Envelope. It 
 ### trig
 An envelope has to be triggered to work. The triggering is controlled differently depending on the context of the Envelope. If is used within a [[Synth]] element it's automatically triggered by incoming events to the [[Synth]]. It can be either from a virtual keyboard on the screen or an incoming [[MIDI]] event. If not used in a [[Synth]] (i.e. if the sound is triggered from touch events or events triggered from an event in another object (like a game) it has to be specified using the "trig" attribute. WebAudioXML has built in triggers for "mouse", "pointer" and "touch".
 
+#### Delay
+There is also a way of specifying a delay after trig is called. One useful posibility for this is to let a gesture (with i.e. relX and relY) be used for some properties in real time and some with a delay causing a echo effect for the actual gesture but the audio data is possibly changed in different ways the first and the second time. See [[Parameters]]
+
+
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <Audio version="1.0" timeUnit="ms">
