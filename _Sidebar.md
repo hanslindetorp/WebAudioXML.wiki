@@ -17,6 +17,7 @@
 ### Interaction
 * [[Pointer]]
 * [[Touch]]
+* [[DeviceOrientation]]
 * [[Custom|Custom Variables]]
 * [[Sequencer]]
 * [[MIDI]]
