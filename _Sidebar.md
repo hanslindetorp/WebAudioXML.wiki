@@ -22,4 +22,4 @@
 * [[Sequencer]]
 * [[MIDI]]
 ***
-[[Javascript API]]
+* [[Javascript API]]
