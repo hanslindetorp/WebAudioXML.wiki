@@ -26,7 +26,7 @@ let audioNode = webAudioXML.querySelector(CCSselector)
 
 ### Other calls
 ```javascript
-webAudioXML.setVariable(variableName, value);
+webAudioXML.setVariable(variableName, value); // if any Element is set to follow, it will.
 webAudioXML.registerPlugin(plugin); There is a plug-in structure on its was.
 
 ``
