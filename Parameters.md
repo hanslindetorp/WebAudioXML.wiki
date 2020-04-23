@@ -108,3 +108,30 @@ Read more on just intonation: [[https://en.wikipedia.org/wiki/Just_intonation]]
 
 #### Delay
 There is also a way of specifying a delay after which the property follows the variable. One useful posibility for this is to let a gesture (with i.e. relX and relY) be used for some properties in real time and some with a delay causing a echo effect for the actual gesture but the audio data is possibly changed in different ways the first and the second time.
+
+#### Range
+The range-attribute defines one or several ranges within the range set by minimum and maximum input values where the mapping shall happen. Ranges are defined with comma separated numbers connected with three dots. The following example makes value mapping in the range between 0 - 20 and 80 - 100. If the incoming value is between 20 and 80, the output value will be set to the minimum output value. T
+
+```XML
+<frequency follow="relX" range="0...20, 80...100" map="0, 100, 0, 20000"></frequency>
+```
+* If the input is 0, the output will be 0
+* If the input is 10, the output will be 10000
+* If the input is 21, the output will be 0
+* If the input is 79, the output will be 0
+* If the input is 80, the output will be 0
+* If the input is 90, the output will be 10000
+* If the input is 100, the output will be 20000
+
+#### Curve
+An alternative to map the value from a minimum value to a maximum value can be changed. If the curve attribute is set, the incoming value will be mapped between incoming and outgoing values using different curves. One example is "bell" which uses a bell curve shape reaching it's maximum value between the minimum and maximum values of the range. If the curve attribute has several values they will map to the corresponding range. I.e. the first curve value correspond to the first range and the second curve correspond to the second range and so forth.
+
+Possible values for curve:
+* bell
+* sine
+* half-sine
+* triangle
+* linear (default)
+
+#### Level
+Every range can have its relative level set in percent. In the same way as "curve", it can have on or several values applying to the corresponding range. It works together with the "max"-attribute. If level is for a range is set to "100", the value for "max" will be reached. If set to "50" only 50% of the "max" attribute will be reached.
