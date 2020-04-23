@@ -39,7 +39,7 @@ document.querySelector("webaudio-keyboard").addEventListener("change" e => {
 The maximum number of [[Voice]]es of the Synth. The more [[Voice]]es, the more CPU required.
 
 ### gain
-Controls the overall output volume of the Synth. 
+Controls the overall output volume of the Synth. Can be set in dB or power value.
 
 ### portamento
 The attribute "portamento" can be set to any value to control the transition time for oscillator frequency change. This makes it possible for oscillatorNodes to glide between notes. The portamento attribute is inherited to all child nodes but only affects the transition time for frequency change on oscillatorNodes. 
