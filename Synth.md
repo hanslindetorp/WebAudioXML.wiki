@@ -41,6 +41,9 @@ The maximum number of [[Voice]]es of the Synth. The more [[Voice]]es, the more C
 ### gain
 Controls the overall output volume of the Synth. 
 
+### portamento
+The attribute "portamento" can be set to any value to control the transition time for oscillator frequency change. This makes it possible for oscillatorNodes to glide between notes. The portamento attribute is inherited to all child nodes but only affects the transition time for frequency change on oscillatorNodes. 
+
 
 ## Example
 
