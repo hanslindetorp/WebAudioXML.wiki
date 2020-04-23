@@ -10,6 +10,7 @@ All values uses the same units as specified by the [[Web Audio API|https://devel
 * Gain leves can be specified using "dB" instead of a power value. I.e. gain="0.5" is the equivalent of gain="-3db". Read more about the relation between decibels and power values: https://en.wikipedia.org/wiki/Decibel
 ```XML
 <GainNode gain="-3dB"></GainNode>
+<GainNode gain="0.5"></GainNode>
 ```
 * Frequency can be mapped using MIDI note numbers:
 ```XML
