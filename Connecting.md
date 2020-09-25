@@ -21,3 +21,15 @@ In this way, it's possible to create a feedback loop in a delay:
   <Send output="#delay"></Send>
 </Chain>
 ```
+
+or sending a signal to a reverb bus:
+
+```XML
+<Chain id="ch1">
+  <Send output="#reverb" gain="-3dB"></Send>
+</Chain>
+
+<Chain id="reverb">
+  <ConvolverNode src="fx/large-bottle-hall.wav"></ConvolverNode>
+</Chain>
+```
