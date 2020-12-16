@@ -55,8 +55,7 @@ The structure of the XML-data follows some basic rules. The root element is name
 ### Native WebAudio nodes
 Any valid Web Audio node can potentially be specified using WebAudioXML. The name structure follows the Web Audio API specification. Currently, the following nodes are implemented and tested: 
 
-* [[AudioBufferSourceNode|https://developer.mozilla.org/en-US/docs/Web/API/AudioBufferSourceNode]]<!--- 
-* [[MediaStreamAudioSourceNode|https://developer.mozilla.org/en-US/docs/Web/API/MediaStreamAudioSourceNode]] -->
+* [[AudioBufferSourceNode|https://developer.mozilla.org/en-US/docs/Web/API/AudioBufferSourceNode]]
 * [[BiquadFilterNode|https://developer.mozilla.org/en-US/docs/Web/API/BiquadFilterNode]]
 * [[ConvolverNode|https://developer.mozilla.org/en-US/docs/Web/API/ConvolverNode]]
 * [[DelayNode|https://developer.mozilla.org/en-US/docs/Web/API/DelayNode]]
@@ -65,6 +64,8 @@ Any valid Web Audio node can potentially be specified using WebAudioXML. The nam
 * [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode]]
 * [[StereoPannerNode|https://developer.mozilla.org/en-US/docs/Web/API/StereoPannerNode]]
 * [[WaveShaperNode|https://developer.mozilla.org/en-US/docs/Web/API/WaveShaperNode]]
+
+<!-- * [[MediaStreamAudioSourceNode|https://developer.mozilla.org/en-US/docs/Web/API/MediaStreamAudioSourceNode]] -->
 
 ### Parameters / Attributes
 Any valid Web Audio parameters can be set using attributes. The following example shows an oscillator node with type set to ‘sawtooth’ and frequency set to 880 Hz.
