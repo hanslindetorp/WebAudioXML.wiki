@@ -2,6 +2,7 @@ There is a very rudimentary event sequencer build into WebAudioXML. It's availab
 
 Method | Description 
 ------ | ----------- 
+webAudioXML.lastGesture.play()|Replays the last gesture
 webAudioXML.addSequence(events, [name])|Adds an eventList in JSON-format to WebAudioXML
 webAudioXML.getSequence([name])|Returns the stored Sequence Object
 webAudioXML.play()|Plays stored sequence
