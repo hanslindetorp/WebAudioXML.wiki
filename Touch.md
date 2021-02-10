@@ -27,3 +27,14 @@ If you build an app for a device that supports TouchEvents, there are plenty of 
 * relMoveY - percent of a specified element or the screen moved since touchDown
 
 The relX, relY, relMoveX and relMoveY the variables refers to a specified element or the whole screen in percent. This element can be specified in the "interactionArea"-attribute for the [[Audio]] element or to the whole screen if not specified.
+
+### Triggers
+You can use the different touch objects to trig Audio Objects like oscillators, audioBuffers and envelopes using the attribute "trig". The following example connects the first finger (touch[0]) to trigger the envelope inside the gain property of a GainNode which is similar to press a key on a MIDI-keyboard.
+
+```XML
+<GainNode>
+  <gain>
+    <Envelope adsr="100 100 50 20" trig="touch[0]" max="1"></Envelope>
+  </gain>
+</GainNode>
+```
