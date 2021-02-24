@@ -12,6 +12,7 @@
 * [[Link]]
 ### Native Web Audio Nodes
 * [[AudioBufferSourceNode]]
+* [[AudioWorkletNode]]
 * [[BiquadFilterNode]]
 * [[ConvolverNode]]
 * [[DelayNode]]
