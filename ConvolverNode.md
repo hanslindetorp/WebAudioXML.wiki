@@ -1,4 +1,4 @@
-https://developer.mozilla.org/en-US/docs/Web/API/ConvolverNode
+The ConvolverNode interface is an AudioNode that performs a Linear Convolution on a given AudioBuffer, often used to achieve a reverb effect
 
 ### Attributes:
 * src
