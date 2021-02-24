@@ -22,7 +22,7 @@
 * [[StereoPannerNode]]
 ***
 * [[Controlling Audio Parameters]]
-* [[Connecting]]
+* [[Audio Signal Routing]]
 ***
 ### Interaction variables
 * [[Pointer]]
