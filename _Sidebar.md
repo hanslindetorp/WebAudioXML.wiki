@@ -21,7 +21,7 @@
 * [[OscillatorNode]]
 * [[StereoPannerNode]]
 ***
-* [[Parameters]]
+* [[Controlling Audio Parameters]]
 * [[Connecting]]
 ***
 ### Interaction variables
