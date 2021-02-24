@@ -9,6 +9,8 @@ The source attribute points to an external javascript file controlling the audio
 
 ### Example
 
+WebAudioXML configuration:
+
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <Audio version="1.0" timeUnit="ms" interactionArea="#touchArea" gain="-10dB">
@@ -16,7 +18,8 @@ The source attribute points to an external javascript file controlling the audio
 </Audio>
 ````
 
-
+Javascript file:
+ 
 ```javascript
 class WhiteNoiseProcessor extends AudioWorkletProcessor {
   process (inputs, outputs, parameters) {
