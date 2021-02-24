@@ -15,11 +15,8 @@ The DynamicsCompressorNode interface provides a compression effect, which lowers
 <?xml version="1.0" encoding="UTF-8"?>
 <Audio version="1.0" timeUnit="ms" interactionArea="#touchArea" gain="-10dB">
   <Chain>
-
-    <OscillatorNode type="sawtooth"></OscillatorNode>
-
+    <AudioBufferSourceNode loop="true" src="loop.mp3" trig="pointer"></AudioBufferSourceNode>
     <DynamicsCompressorNode ratio="20" threshold="-40"></BiquadFilterNode>
-
   </Chain>
 </Audio>
 ````
