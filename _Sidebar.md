@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Demos]]
 ***
-### Elements
+### WebAudioXML Elements
 * [[Audio]]
 * [[Mixer]]
 * [[Chain]]
@@ -10,11 +10,20 @@
 * [[Synth]]
 * [[Voice]]
 * [[Link]]
+### Native Web Audio Nodes
+* [[AudioBufferSourceNode]]
+* [[BiquadFilterNode]]
+* [[ConvolverNode]]
+* [[DelayNode]]
+* [[DynamicsCompressorNode]]
+* [[GainNode]]
+* [[OscillatorNode]]
+* [[StereoPannerNode]]
 ***
 * [[Parameters]]
 * [[Connecting]]
 ***
-### Interaction
+### Interaction variables
 * [[Pointer]]
 * [[Touch]]
 * [[DeviceOrientation]]
