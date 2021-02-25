@@ -33,3 +33,40 @@ or sending a signal to a reverb bus:
   <ConvolverNode src="fx/large-bottle-hall.wav"></ConvolverNode>
 </Chain>
 ```
+
+### Complex routing
+There are no limits for how many destinations one output can be routed to. E.g. if several elements have a common class name, an output can connect to them by targeting their class name (in a similar way to how a CSS rule can apply to multiple HTML elements with the same class name (in this example, I've used both id and class names for clarity but the ids are not used). If CSS selectors are new to you, it's recommended to have a read at W3schools to realize all possibilities: https://www.w3schools.com/cssref/css_selectors.asp
+
+ex:
+```XML
+<Chain id="ch1">
+  <Send output=".reverb" gain="-3dB"></Send>
+</Chain>
+
+<Chain id="reverb1" class="reverb">
+  <ConvolverNode src="fx/large-bottle-hall1.wav"></ConvolverNode>
+</Chain>
+
+<Chain id="reverb2" class="reverb">
+  <ConvolverNode src="fx/large-bottle-hall2.wav"></ConvolverNode>
+</Chain>
+```
+
+As well as having one output being connected to multiple targets, the opposite is also possible; many outputs can connect to one single target. This is mimicking the behaviour of a mixing console sending audio from all channels to one effect channel.
+
+ex:
+
+```XML
+<Chain id="ch1">
+  <Send output="#reverb" gain="-3dB"></Send>
+</Chain>
+
+<Chain id="ch2">
+  <Send output="#reverb" gain="-6dB"></Send>
+</Chain>
+
+<Chain id="reverb">
+  <ConvolverNode src="fx/large-bottle-hall1.wav"></ConvolverNode>
+</Chain>
+
+```
