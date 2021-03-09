@@ -18,6 +18,7 @@
 * [[DelayNode]]
 * [[DynamicsCompressorNode]]
 * [[GainNode]]
+* [[MediaStreamAudioSourceNode]]
 * [[OscillatorNode]]
 * [[StereoPannerNode]]
 ***
