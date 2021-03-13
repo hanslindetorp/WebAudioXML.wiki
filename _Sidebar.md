@@ -22,8 +22,9 @@
 * [[OscillatorNode]]
 * [[StereoPannerNode]]
 ***
-* [[Controlling Audio Parameters]]
 * [[Audio Signal Routing]]
+* [[Controlling Audio Parameters]]
+* [[Parameter Mapping]]
 ***
 ### Interaction variables
 * [[Pointer]]
