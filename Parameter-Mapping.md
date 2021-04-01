@@ -5,6 +5,7 @@ The mapIn attribute typically contains two or more values (separated by comma or
 
 ### MapOut
 The mapOut attribute typically contains the same number of values as the mapIn attribute. In the simplest case there will be two mapIn values and two mapOut values. This maps the minIn to minOut and maxIn to maxOut and interpolates the values in between. 
+If the mapOut contains at least one string value (that is not referring to a numeric variable) the nearest mapOut value will be used. This is useful for mapping an incoming numeric value to a string value that can be used for selecting waveforms, filter types etc. 
 
 ### Curve
 When the input value falls between two mapIn values, the output value will be interpolated according to the relative distance to the nearest lower and nearest higher mapIn value. The conversion is done linearly if not specified differently with the "curve" attribute. It can be specified with one or more (typically one less than the number of mapIn values) to specify one curve for all interpolations or different curves for each region. The following curves are available:
@@ -53,4 +54,4 @@ steps="[ [0, 2, 4, 5, 7, 9, 11, 12], [0, 2, 3, 5, 7, 8, 10, 12] ]"
 
 
 ### Conversion
-After the value is mapped and (possibly) snapped to a 
+After the value is mapped and (possibly) snapped to a value it might be converted to another value domain using the "conv" attribute. It is typically a preset conversion function like "MIDI->frequency" or a user specified javascript function where "x" is the mapped variable. The output after the conversion function is finally stored in the parameter or variable object. If the parameter is an audio parameter, the value will be set immediately.
