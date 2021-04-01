@@ -1,14 +1,14 @@
-One core feature of WebAudioXML is the syntax for specifying how external variables can be mapped to a specific parameter in WebAudioXML. The feature applies to user defined variable elements and native audio parameters alike. The mapping can be a very straight forward, linear transformation from an incoming range of the external variable to a target range that suits an audio parameter. This makes it possible to map incoming values between 0 and 100 to a parameter value between 100 and 100 (that might be useful for the frequency of a filter or an oscillator). In many cases the value needs to be transformed in a more complex way. E.g. the frequency value would benefit from an exponential increase rather than a linear and a MIDI note number (values between 0 and 127) needs to be converted to the frequency domain to make musically sense. On the way, the value might need to be snapped to a value in a list of steps to map interpolated values to an asymmetric pattern of values. All this can be done using the mapIn, mapOut, curve, steps and conv attributes as follows: 
+One core feature of WebAudioXML is the syntax for specifying how external variables can be mapped to a specific parameter in WebAudioXML. The feature applies to user defined variable elements and native audio parameters alike. The mapping can be a very straight forward, linear transformation from an incoming range of the external variable to a target range that suits an audio parameter. This makes it possible to map incoming values between 0 and 100 to a parameter value between 100 and 100 (that might be useful for the frequency of a filter or an oscillator). In many cases the value needs to be transformed in a more complex way. E.g. the frequency value would benefit from an exponential increase rather than a linear and a MIDI note number (values between 0 and 127) needs to be converted to the frequency domain to make musically sense. On the way, the value might need to be snapped to a value in a list of steps to map interpolated values to an asymmetric pattern of values. All this can be done using the mapin, mapout, curve, steps and conv attributes as follows: 
 
-### MapIn
-The mapIn attribute typically contains two or more values (separated by comma or space). The basic function is to specify one "min" value and one "max" value for the incoming variable. This is the foundation for the mapping process. Those two values are used to map the incoming variable to a "minOut" and "maxOut" value and to be interpolated for any value in between. If multiple values are used, it's possible to design a complex curve as the relationship between the incoming and outgoing value. 
+### mapin
+The "mapin" attribute typically contains two or more values (separated by comma or space). The basic function is to specify one "min" value and one "max" value for the incoming variable. This is the foundation for the mapping process. Those two values are used to map the incoming variable to a "minOut" and "maxOut" value and to be interpolated for any value in between. If multiple values are used, it's possible to design a complex curve as the relationship between the incoming and outgoing value. 
 
-### MapOut
-The mapOut attribute typically contains the same number of values as the mapIn attribute. In the simplest case there will be two mapIn values and two mapOut values. This maps the minIn to minOut and maxIn to maxOut and interpolates the values in between. 
-If the mapOut contains at least one string value (that is not referring to a numeric variable) the nearest mapOut value will be used. This is useful for mapping an incoming numeric value to a string value that can be used for selecting waveforms, filter types etc. 
+### mapout
+The mapout attribute typically contains the same number of values as the mapin attribute. In the simplest case there will be two mapin values and two mapout values. This maps the minIn to minOut and maxIn to maxOut and interpolates the values in between. 
+If the mapout contains at least one string value (that is not referring to a numeric variable) the nearest mapout value will be used. This is useful for mapping an incoming numeric value to a string value that can be used for selecting waveforms, filter types etc. 
 
-### Curve
-When the input value falls between two mapIn values, the output value will be interpolated according to the relative distance to the nearest lower and nearest higher mapIn value. The conversion is done linearly if not specified differently with the "curve" attribute. It can be specified with one or more (typically one less than the number of mapIn values) to specify one curve for all interpolations or different curves for each region. The following curves are available:
+### curve
+When the input value falls between two mapin values, the output value will be interpolated according to the relative distance to the nearest lower and nearest higher mapin value. The conversion is done linearly if not specified differently with the "curve" attribute. It can be specified with one or more (typically one less than the number of mapin values) to specify one curve for all interpolations or different curves for each region. The following curves are available:
 
 * linear (default)
 * easeInQuad (or just easeIn)
@@ -38,8 +38,8 @@ There is also a possibility to specify a custom javascript expression to define 
 curve="Math.pow(x, 2)"
 ```
 
-### Steps
-After the mapping process has taken place (meaning the value is now between the minimum and maximum mapOut values) the value can be snapped to list of values. It was originally created to snap a linear MIDI note value to a predefined scale but can be used to snap any value to a defined pattern. This is done by specifying a scale with comma or space separated numbers. The scale is repeated as a pattern between the minimum and maximum mapOut values. The last number defines the modulus value for the pattern (e.g. the "octave" for a normal musical scale).
+### steps
+After the mapping process has taken place (meaning the value is now between the minimum and maximum mapout values) the value can be snapped to list of values. It was originally created to snap a linear MIDI note value to a predefined scale but can be used to snap any value to a defined pattern. This is done by specifying a scale with comma or space separated numbers. The scale is repeated as a pattern between the minimum and maximum mapout values. The last number defines the modulus value for the pattern (e.g. the "octave" for a normal musical scale).
 
 ex. 
 
@@ -50,10 +50,10 @@ ex.
 In this example incoming values between 0 and 100 will be mapped to a value between 60 and 84 (useful MIDI note values) and then snapped to one of the following: 60, 62, 64, 65, 67, 69, 71, 72, 74, 75, 77, 79, 80, 82, 84
 
 ```XML
-<var name="noteNr" follow="relX" mapIn="0 100" mapOut="60 84" steps="0 2 4 5 7 9 11 12"></var>
+<var name="noteNr" follow="relX" mapin="0 100" mapout="60 84" steps="0 2 4 5 7 9 11 12"></var>
 ```
 
-It's possible to define different steps for different map regions (e.g. one pattern between the first and second mapIn values and another steps pattern between the second and third mapIn values). For multiple steps you have to use a strict bracket and comma based syntax like this:
+It's possible to define different steps for different map regions (e.g. one pattern between the first and second mapin values and another steps pattern between the second and third mapin values). For multiple steps you have to use a strict bracket and comma based syntax like this:
 
 ex. multiple step patterns:
 
@@ -62,7 +62,7 @@ steps="[ [0, 2, 4, 5, 7, 9, 11, 12], [0, 2, 3, 5, 7, 8, 10, 12] ]"
 ```
 
 
-### Convert
+### convert
 After the value is mapped and (possibly) snapped to a value it might be converted to another value domain using the "convert" attribute. It is typically a preset conversion function like "MIDI->frequency" or a user specified javascript function where "x" is the mapped variable. This example is the equivalent to the preset "MIDI->frequency":
 
 ```XML
