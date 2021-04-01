@@ -2,13 +2,56 @@ New feature to be published soon.
 
 
 ### MapIn
+The mapIn attribute typically contains two or more values (separated by comma or space). The basic function is to specify one "min" value and one "max" value for the incoming variable. This is the foundation for the mapping process. Those two values are used to map the incoming variable to a "minOut" and "maxOut" value and to be interpolated for any value in between. If multiple values are used, it's possible to design a complex curve as the relationship between the incoming and outgoing value. 
 
 ### MapOut
+The mapOut attribute typically contains the same number of values as the mapIn attribute. In the simplest case there will be two mapIn values and two mapOut values. This maps the minIn to minOut and maxIn to maxOut and interpolates the values in between. 
 
 ### Curve
+When the input value falls between two mapIn values, the output value will be interpolated according to the relative distance to the nearest lower and nearest higher mapIn value. The conversion is done linearly if not specified differently with the "curve" attribute. It can be specified with one or more (typically one less than the number of mapIn values) to specify one curve for all interpolations or different curves for each region. The following curves are available:
+
+* linear (default)
+* easeInQuad (or just easeIn)
+* easeOutQuad (or just easeOut)
+* easeInOutQuad (or just easeInOut)
+* easeInCubic
+* easeOutCubic
+* easeInOutCubic
+* easeInQuart
+* easeOutQuart
+* easeInOutQuart
+* easeInQuint
+* easeOutQuint
+* easeInOutQuint
+* easeInSin
+* easeOutSin
+* easeInOutSin
+* easeInElastic
+* easeOutElastic
+* easeInOutElastic
 
 See graphical display of different easing functions: https://easings.net/
 
 ### Steps
+After the mapping process has taken place (meaning the value is now between the minimum and maximum mapOut values) the value can be snapped to list of values. It was originally created to snap a linear MIDI note value to a predefined scale but can be used to snap any value to a defined pattern. This is done by specifying a scale with comma or space separated numbers. The scale is repeated as a pattern between the minimum and maximum mapOut values. The last number defines the modulus value for the pattern (e.g. the "octave" for a normal musical scale).
+
+ex. 
+
+* major scale: steps="0 2 4 5 7 9 11 12"
+* minor scale: steps="0 2 3 5 7 8 10 12"
+* diminished scale: steps="0 2 3"
+
+In this example incoming values between 0 and 100 will be mapped to a value between 60 and 84 (useful MIDI note values) and then snapped to one of the following: 60, 62, 64, 65, 67, 69, 71, 72, 74, 75, 77, 79, 80, 82, 84
+
+```XML
+<var name="noteNr" follow="relX" mapIn="0 100" mapOut="60 84" steps="0 2 4 5 7 9 11 12"></var>
+```
+
+It's possible to define different steps for different map regions (e.g. one pattern between the first and second mapIn values and another steps pattern between the second and third mapIn values). For multiple steps you have to use a strict bracket and comma based syntax like this:
+
+ex. multiple step patterns:
+steps="[[0, 2, 4, 5, 7, 9, 11, 12], [0, 2, 3, 5, 7, 8, 10, 12]]"
+
 
 ### Conversion
+After the value is mapped and (possibly) snapped to a 
