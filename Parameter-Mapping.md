@@ -32,6 +32,12 @@ When the input value falls between two mapIn values, the output value will be in
 
 See graphical display of different easing functions: https://easings.net/
 
+There is also a possibility to specify a custom javascript expression to define the curve. Please note that the incoming value shall be named "x" and can be a value between 0 and 1. The expression shall return a value between 0 and 1. The following example generates an exponential curve similar to the preset function "easeInQuad":
+
+```XML
+curve="Math.pow(x, 2)"
+```
+
 ### Steps
 After the mapping process has taken place (meaning the value is now between the minimum and maximum mapOut values) the value can be snapped to list of values. It was originally created to snap a linear MIDI note value to a predefined scale but can be used to snap any value to a defined pattern. This is done by specifying a scale with comma or space separated numbers. The scale is repeated as a pattern between the minimum and maximum mapOut values. The last number defines the modulus value for the pattern (e.g. the "octave" for a normal musical scale).
 
@@ -50,8 +56,17 @@ In this example incoming values between 0 and 100 will be mapped to a value betw
 It's possible to define different steps for different map regions (e.g. one pattern between the first and second mapIn values and another steps pattern between the second and third mapIn values). For multiple steps you have to use a strict bracket and comma based syntax like this:
 
 ex. multiple step patterns:
+
+```XML
 steps="[ [0, 2, 4, 5, 7, 9, 11, 12], [0, 2, 3, 5, 7, 8, 10, 12] ]"
+```
 
 
 ### Convert
-After the value is mapped and (possibly) snapped to a value it might be converted to another value domain using the "convert" attribute. It is typically a preset conversion function like "MIDI->frequency" or a user specified javascript function where "x" is the mapped variable. The output after the conversion function is finally stored in the parameter or variable object. If the parameter is an audio parameter, the value will be set immediately.
+After the value is mapped and (possibly) snapped to a value it might be converted to another value domain using the "convert" attribute. It is typically a preset conversion function like "MIDI->frequency" or a user specified javascript function where "x" is the mapped variable. This example is the equivalent to the preset "MIDI->frequency":
+
+```XML
+convert="440 * Math.pow(2, (note - 69) / 12)"
+```
+
+The output of the convert function is finally stored in the parameter or variable object. If the parameter is an audio parameter, the value will be set immediately.
