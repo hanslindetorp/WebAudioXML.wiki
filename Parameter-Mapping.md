@@ -50,7 +50,7 @@ In this example incoming values between 0 and 100 will be mapped to a value betw
 It's possible to define different steps for different map regions (e.g. one pattern between the first and second mapIn values and another steps pattern between the second and third mapIn values). For multiple steps you have to use a strict bracket and comma based syntax like this:
 
 ex. multiple step patterns:
-steps="[[0, 2, 4, 5, 7, 9, 11, 12], [0, 2, 3, 5, 7, 8, 10, 12]]"
+steps="[ [0, 2, 4, 5, 7, 9, 11, 12], [0, 2, 3, 5, 7, 8, 10, 12] ]"
 
 
 ### Conversion
