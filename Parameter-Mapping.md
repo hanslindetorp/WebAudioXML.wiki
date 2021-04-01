@@ -53,5 +53,5 @@ ex. multiple step patterns:
 steps="[ [0, 2, 4, 5, 7, 9, 11, 12], [0, 2, 3, 5, 7, 8, 10, 12] ]"
 
 
-### Conversion
-After the value is mapped and (possibly) snapped to a value it might be converted to another value domain using the "conv" attribute. It is typically a preset conversion function like "MIDI->frequency" or a user specified javascript function where "x" is the mapped variable. The output after the conversion function is finally stored in the parameter or variable object. If the parameter is an audio parameter, the value will be set immediately.
+### Convert
+After the value is mapped and (possibly) snapped to a value it might be converted to another value domain using the "convert" attribute. It is typically a preset conversion function like "MIDI->frequency" or a user specified javascript function where "x" is the mapped variable. The output after the conversion function is finally stored in the parameter or variable object. If the parameter is an audio parameter, the value will be set immediately.
