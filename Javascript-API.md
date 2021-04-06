@@ -15,7 +15,7 @@ webAudioXML.setVariable(variableName, value); // if any Element is set to follow
 ```
 Set a variable object anywhere in the configuration. This uses the querySelector function (see below) to target a specific variable object. If any element is set to follow this variable, it will map and follow accordingly.
 ```javascript
-webAudioXML.querySelector(CCSselector).value = newValue;
+webAudioXML.querySelector(CCSselector).value = value;
 ```
 
 
