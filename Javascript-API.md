@@ -11,7 +11,7 @@ webAudioXML.stop(CSSselector);
 ### Setting variables
 Set a variable in the root of WebAudioXML. If any element is set to follow this variable, it will map and follow accordingly.
 ```javascript
-webAudioXML.setVariable(variableName, value); // if any Element is set to follow, it will.
+webAudioXML.setVariable(variableName, value); 
 ```
 Set a variable object anywhere in the configuration. This uses the querySelector function (see below) to target a specific variable object. If any element is set to follow this variable, it will map and follow accordingly.
 ```javascript
