@@ -37,7 +37,7 @@ let audioNode = webAudioXML.querySelector(CCSselector)
 ```
 
 ### Plugins
-If several WebAudio frameworks should cooperate in the same web page, they need to share the same context object. Currently iMusic -https://github.com/hanslindetorp/imusic - is the only that can plugin and integrate into the WebAudioXML environment (and it does so automatically if WebAudioXML is loaded before iMusic loads) but there are plans to add support for more frameworks in the near future, including Tone.js and WebPD.
+If several WebAudio frameworks should cooperate in the same web page, they need to share the same context object. Currently [[iMusic|https://github.com/hanslindetorp/imusic]] is the only that can plugin and integrate into the WebAudioXML environment (and it does so automatically if WebAudioXML is loaded before iMusic loads) but there are plans to add support for more frameworks in the near future, including [[Tone.js|https://tonejs.github.io/]] and [[WebPD|https://github.com/sebpiq/WebPd]].
 
 ```javascript
 // not yet available
