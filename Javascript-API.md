@@ -7,6 +7,18 @@ webAudioXML.start(CSSselector);
 webAudioXML.stop(CSSselector);
 ```
 
+
+### Setting variables
+Set a variable in the root of WebAudioXML. If any element is set to follow this variable, it will map and follow accordingly.
+```javascript
+webAudioXML.setVariable(variableName, value); // if any Element is set to follow, it will.
+```
+Set a variable object anywhere in the configuration. This uses the querySelector function (see below) to target a specific variable object. If any element is set to follow this variable, it will map and follow accordingly.
+```javascript
+webAudioXML.querySelector(CCSselector).value = newValue;
+```
+
+
 ### Sequencer
 ```javascript
 // returns the first node matching the CCS-selector string
@@ -24,11 +36,10 @@ webAudioXML.copyLastGesture() - Returns a Sequence Object with the events for la
 let audioNode = webAudioXML.querySelector(CCSselector)
 ```
 
-### Other calls
+### Plugins
+If several WebAudio frameworks should cooperate in the same web page, they need to share the same context object. Currently iMusic -https://github.com/hanslindetorp/imusic - is the only that can plugin and integrate into the WebAudioXML environment (and it does so automatically if WebAudioXML is loaded before iMusic loads) but there are plans to add support for more frameworks in the near future, including Tone.js and WebPD.
+
 ```javascript
-webAudioXML.setVariable(variableName, value); // if any Element is set to follow, it will.
-
 // not yet available
-//webAudioXML.registerPlugin(plugin);
-
+// webAudioXML.registerPlugin(plugin);
 ``
