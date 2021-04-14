@@ -18,5 +18,8 @@ ex: specifying both CSS selector and event:
 When using a more complex CSS selector including a comma sign (e.g. to specify multiple elements), you need to use a semicolon to separate the CSS selector from the event:
 
 ```XML
-<Envelope adsr="100 10 50 20" start=".button, div -> a:first-child(), mouseenter" stop=".button, div -> a:first-child(), mouseleave" max="1"></Envelope>
+<Envelope adsr="100 10 50 20" 
+  start=".button, div -> a:first-child(), mouseenter" 
+  stop=".button, div -> a:first-child(), mouseleave" max="1">
+</Envelope>
 ```
