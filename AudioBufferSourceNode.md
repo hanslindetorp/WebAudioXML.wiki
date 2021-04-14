@@ -7,6 +7,7 @@ The AudioBufferSourceNode lets you buffer and playback an audio file.
 * loopStart
 * loopEnd
 * trig
+* release
 * playbackRate
 
 ### Example
