@@ -28,6 +28,7 @@
 ***
 ### Interaction
 * [[Start and Stop]]
+* [[Delay]]
 * [[Pointer]]
 * [[Touch]]
 * [[DeviceOrientation]]
