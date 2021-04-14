@@ -27,7 +27,7 @@
 * [[Parameter Mapping]]
 ***
 ### Interaction
-* [[Trig and Release]]
+* [[Start and Stop]]
 * [[Pointer]]
 * [[Touch]]
 * [[DeviceOrientation]]
