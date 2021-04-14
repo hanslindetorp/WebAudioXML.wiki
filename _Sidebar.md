@@ -26,7 +26,8 @@
 * [[Controlling Audio Parameters]]
 * [[Parameter Mapping]]
 ***
-### Interaction variables
+### Interaction
+* [[Trig and Release]]
 * [[Pointer]]
 * [[Touch]]
 * [[DeviceOrientation]]
