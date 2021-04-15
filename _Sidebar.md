@@ -31,6 +31,7 @@
 * [[Start and Stop]]
 * [[Delay]]
 * [[Pointer]]
+* [[Mouse]]
 * [[Touch]]
 * [[DeviceOrientation]]
 * [[Custom|Custom Variables]]
