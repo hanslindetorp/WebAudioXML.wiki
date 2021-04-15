@@ -21,6 +21,7 @@
 * [[MediaStreamAudioSourceNode]]
 * [[OscillatorNode]]
 * [[StereoPannerNode]]
+* [[PannerNode]]
 ***
 * [[Audio Signal Routing]]
 * [[Controlling Audio Parameters]]
