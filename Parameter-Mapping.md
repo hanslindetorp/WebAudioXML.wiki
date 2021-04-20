@@ -71,7 +71,7 @@ steps="[ [0, 2, 4, 5, 7, 9, 11, 12], [0, 2, 3, 5, 7, 8, 10, 12] ]"
 After the value is mapped and (possibly) snapped to a value it might be converted to another value domain using the "convert" attribute. It is typically a preset conversion function like "MIDI->frequency" or a user specified javascript function where "x" is the mapped variable. This example is the equivalent to the preset "MIDI->frequency":
 
 #### Note:
-Multiple values MUST be separated by semicolon.
+Multiple functions (for converting different input ranges differently) MUST be separated by semicolon (in order for the functions to be able to contain commas and spaces).
 
 ```XML
 convert="440 * Math.pow(2, (x - 69) / 12)"
