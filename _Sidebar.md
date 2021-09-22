@@ -22,6 +22,7 @@
 * [[OscillatorNode]]
 * [[StereoPannerNode]]
 * [[PannerNode]]
+* [[WaveShaperNode]]
 ***
 * [[Audio Signal Routing]]
 * [[Controlling Audio Parameters]]
