@@ -17,9 +17,9 @@ The AmbientAudio element simplifies the implementation of background sounds. It 
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
-<Audio version="1.0">
+<Audio version="1.0" timeUnit="ms">
 
-    <AmbientAudio id="ambience1" src="audio/ambience1.mp3" crossFade="2"></AmbientAudio>
+    <AmbientAudio id="ambience1" src="audio/ambience1.mp3" crossFade="2000"></AmbientAudio>
 
 </Audio>
 ````
