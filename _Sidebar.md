@@ -10,6 +10,7 @@
 * [[Synth]]
 * [[Voice]]
 * [[Link]]
+* [[Var]]
 ### Native Web Audio Nodes
 * [[AudioBufferSourceNode]]
 * [[AudioWorkletNode]]
