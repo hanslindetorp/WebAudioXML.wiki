@@ -11,6 +11,8 @@
 * [[Voice]]
 * [[Link]]
 * [[Var]]
+* [[ObjectBasedAudio]]
+* [[AmbientAudio]]
 ### Native Web Audio Nodes
 * [[AudioBufferSourceNode]]
 * [[AudioWorkletNode]]
