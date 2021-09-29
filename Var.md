@@ -12,13 +12,15 @@ The following code shows how a slider sets the variable "slider_value" and how t
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <Audio version="1.0">
+
     <var name="slider_value" value="0"></var>
-    <var name="eq_low" value="$mix" mapin="0,100" mapout="3,-12" convert="dB->power"></var>
-    <var name="eq_high" value="$mix" mapin="0,100" mapout="-12,3" convert="dB->power"></var>
+    <var name="eq_low" value="$slider_value" mapin="0,100" mapout="3,-12" convert="dB->power"></var>
+    <var name="eq_high" value="$slider_value" mapin="0,100" mapout="-12,3" convert="dB->power"></var>
 
     <Chain id="EQ">
         <BiquadFilterNode type="lowshelf" frequency="300" gain="$eq_low"></BiquadFilterNode>
         <BiquadFilterNode type="highshelf" frequency="2000" gain="$eq_high"></BiquadFilterNode>
     </Chain>
+
 </Audio>  
 ```
