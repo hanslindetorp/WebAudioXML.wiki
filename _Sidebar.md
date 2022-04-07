@@ -1,7 +1,22 @@
 * [[Home]]
 * [[Demos]]
 ***
-### WebAudioXML Elements
+### Native Web Audio Nodes
+* [[AudioBufferSourceNode]]
+* [[AudioWorkletNode]]
+* [[BiquadFilterNode]]
+* [[ConvolverNode]]
+* [[ChannelMergerNode]]
+* [[ChannelSplitterNode]]
+* [[DelayNode]]
+* [[DynamicsCompressorNode]]
+* [[GainNode]]
+* [[MediaStreamAudioSourceNode]]
+* [[OscillatorNode]]
+* [[StereoPannerNode]]
+* [[PannerNode]]
+* [[WaveShaperNode]]
+### Custom Elements
 * [[Audio]]
 * [[Mixer]]
 * [[Chain]]
@@ -13,19 +28,6 @@
 * [[Var]]
 * [[ObjectBasedAudio]]
 * [[AmbientAudio]]
-### Native Web Audio Nodes
-* [[AudioBufferSourceNode]]
-* [[AudioWorkletNode]]
-* [[BiquadFilterNode]]
-* [[ConvolverNode]]
-* [[DelayNode]]
-* [[DynamicsCompressorNode]]
-* [[GainNode]]
-* [[MediaStreamAudioSourceNode]]
-* [[OscillatorNode]]
-* [[StereoPannerNode]]
-* [[PannerNode]]
-* [[WaveShaperNode]]
 ***
 * [[Audio Signal Routing]]
 * [[Controlling Audio Parameters]]
