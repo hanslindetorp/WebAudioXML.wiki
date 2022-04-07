@@ -1,7 +1,8 @@
 The ChannelMergerNode is useful if you want to merge multiple audio streams into one multichannel stream (e.g. left and right). The child nodes are targeted in index order to each output channel in the system. If there are more child nodes than output channels on the current sound card, the audio signal will be connected to the target output index % number of audio channels.
 
 attributes:
-* crossfade
+* pan (-1 to 1)
+* crossfade (0 to 1)
 
 The crossfade attribute makes it possible to crossfade the volume between the child elements.
 
