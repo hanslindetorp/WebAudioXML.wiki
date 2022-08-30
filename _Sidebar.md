@@ -24,8 +24,8 @@
 * [[Envelope]]
 * [[Synth]]
 * [[Voice]]
-* [[Link]]
-* [[Var]]
+* [[include]]
+* [[var]]
 * [[ObjectBasedAudio]]
 * [[AmbientAudio]]
 ***
