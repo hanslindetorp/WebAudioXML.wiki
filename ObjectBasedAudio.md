@@ -9,6 +9,7 @@ ObjectBasedAudio is an element that simplifies the implementation of 3D-audio ob
 * trig
 * release
 * playbackRate
+* gain
 
 
 * coneInnerAngle
@@ -38,9 +39,10 @@ ObjectBasedAudio is an element that simplifies the implementation of 3D-audio ob
     <ObjectBasedAudio 
         id="sound1" ¨
         src="audio/dr1.mp3" 
+        gain="-3dB"
         positionX="10" 
         positionZ="-10"
-        convolution="audio/convolution1.mp3
+        convolution="audio/convolution1.mp3"
         convolutionGain="+3dB"
     ></ObjectBasedAudio>
 
