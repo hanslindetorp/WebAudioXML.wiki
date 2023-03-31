@@ -16,6 +16,7 @@ Multiple values MUST be separated by semicolon.
 The following preset curves are available:
 
 * linear (default)
+* step
 * easeInQuad (or just easeIn)
 * easeOutQuad (or just easeOut)
 * easeInOutQuad (or just easeInOut)
