@@ -1,0 +1,1 @@
+The CustomElement <waxml-xy-area> is a two-dimensional interactive controller.
