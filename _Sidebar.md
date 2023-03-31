@@ -16,7 +16,7 @@
 * [[StereoPannerNode]]
 * [[PannerNode]]
 * [[WaveShaperNode]]
-### Custom Elements
+### WAXML Nodes
 * [[Audio]]
 * [[Mixer]]
 * [[Chain]]
@@ -32,7 +32,11 @@
 * [[Audio Signal Routing]]
 * [[Controlling Audio Parameters]]
 * [[Parameter Mapping]]
-***
+### HTML CustomElements
+* [[waxml-xy-area]]
+* [[waxml-xy-handle]]
+* [[waxml-display]]
+* [[waxml-midi-controller]]
 ### Interaction
 * [[Start and Stop]]
 * [[Delay]]
