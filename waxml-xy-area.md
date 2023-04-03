@@ -11,4 +11,4 @@ type: square or circle
 
 
 
-![Gamelan](https://github.com/hanslindetorp/WebAudioXML/blob/master/demos/Gamelan/img/DemungPL.jpg?raw=true?raw=true "Title")
+![Gamelan](https://github.com/hanslindetorp/WebAudioXML/blob/master/demos/Gamelan/img/xy-area.png?raw=true?raw=true "Title")
