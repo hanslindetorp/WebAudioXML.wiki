@@ -11,4 +11,4 @@ The <waxml-xy-area> element can have the following attributes:
 
 
 
-![Gamelan](https://github.com/hanslindetorp/WebAudioXML/blob/master/demos/Gamelan/img/xy-area.png?raw=true?raw=true "Title")
+![<waxml-xy-area>](https://github.com/hanslindetorp/WebAudioXML/blob/master/demos/Gamelan/img/xy-area.png?raw=true?raw=true "Title")
