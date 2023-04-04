@@ -16,6 +16,23 @@ A simple, circular xy-area with one handle:
 <br />
 <img src="https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/master/wiki/img/waxml-area.png" title="Circle with handle" width="200" height="auto" />
 
+The HTML to generate the circular waxml-xy-area with one handle:
+```HTML
+<waxml-xy-area 
+	width="300" 
+	height="300" 
+	type="circle" 
+	background-color="#ccf" 
+	border="3px solid #333">
+
+	<waxml-xy-handle
+		x="0.5"
+		y="0.5"
+	></waxml-xy-handle>
+
+</waxml-xy-area>
+```
+
 Ex.2
 An xy-area with separate handles for different audio files and the listener to preview spacial audio using [[ObjectBasedAudio]] elements:
 <br />
