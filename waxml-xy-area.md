@@ -14,4 +14,4 @@ A simple, circular xy-area with one handle:
 
 Ex.2
 An xy-area with separate handles for different audio files and the listener to preview spacial audio using [[ObjectBasedAudio]] elements:
-![3D-audio panning](https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/blob/master/wiki/img/3D-audio.png)
+![3D-audio panning](https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/blob/master/wiki/img/3D-audio.png "3D-audio panning")
