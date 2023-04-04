@@ -8,4 +8,10 @@ The <waxml-xy-area> element can have the following attributes:
 * height: height in pixels
 * type: square or circle
 
+Ex.1
+A simple, circular xy-area with one handle:
 ![Circle with handle](https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/master/wiki/img/waxml-area.png "Circle with handle")
+
+Ex.2
+An xy-area with separate handles for different audio files and the listener to preview spacial audio using [[ObjectBasedAudio]] elements:
+![3D-audio panning](https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/blob/master/wiki/img/3D-audio.png)
