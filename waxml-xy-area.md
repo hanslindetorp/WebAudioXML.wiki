@@ -10,6 +10,7 @@ The <waxml-xy-area> element can have the following attributes:
 
 Ex.1
 A simple, circular xy-area with one handle:
+<img src="https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/master/wiki/img/waxml-area.png" title="Circle with handle" width="200" height="auto" />
 ![Circle with handle](https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/master/wiki/img/waxml-area.png =300x300)
 
 Ex.2
