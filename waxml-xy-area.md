@@ -8,7 +8,4 @@ The <waxml-xy-area> element can have the following attributes:
 * height: height in pixels
 * type: square or circle
 
-
-
-
-![<waxml-xy-area>](https://github.com/hanslindetorp/WebAudioXML/blob/master/demos/Gamelan/img/xy-area.png?raw=true?raw=true "Title")
+![Circle with handle](https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/master/wiki/img/waxml-area.png "Circle with handle")
