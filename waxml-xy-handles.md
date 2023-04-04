@@ -1,0 +1,1 @@
+The <waxml-xy-handle> CustomElement is a 2D-slider that can be dragged on the x and/or y axis. It has to be a child of a [[waxml-xy-area]] and should be used to control variables in WAXML. The variable names to be set in WAXML are specified using the ''targets'' attribute. 
