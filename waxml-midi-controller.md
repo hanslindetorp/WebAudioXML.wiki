@@ -15,7 +15,6 @@ The <waxml-midi-controller> is an HTML Custom Element for adding an interactive 
 
 
 ## Keyboard
-HTML:
 ```HTML
 <waxml-midi-controller type="keyboard" width="400" height="100" min="36" max="84" ></waxml-midi-controller>
 
@@ -28,7 +27,6 @@ HTML:
 
 ## Launchpad
 
-HTML:
 ```HTML
 <waxml-midi-controller width="400" height="400" min="34" cols="8" rows="8" type="launchpad" scale="minor" labels="abcdefg" overlap="5" keyCommands="zxcvbnmasdfghjklöäqwertyuiopå" midiIn="true"></waxml-midi-controller>
 
