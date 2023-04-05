@@ -1,5 +1,19 @@
 The Envelope element acts as a typical [[Envelope|https://en.wikipedia.org/wiki/Envelope_(music)]] in a synthesizer. Currently it supports the standard ADSR parameters. It has to be placed INSIDE a [[parameter|Parameters]] to make sense. It has the following attributes:
 
+
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<Audio version="1.0" timeUnit="ms">
+  <Envelope name="env1" ADSR="10 100 40 100" max="1" trig="MIDI:NoteOn" stop="MIDI:NoteOff" />
+
+  <OscillatorNode output="next" />
+  <GainNode gain="$env1 />
+
+</Audio>
+```
+This example shows an [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode]] connected through a [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]] whose output is connected to the [[Audio]] main output.
+The [[gain|https://developer.mozilla.org/en-US/docs/Web/API/GainNode/gain]] property of the [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]] is controlled by the Envelope. The Envelopes ADSR attribute values are set using milliseconds because it inherits the "timeUnit" attribute from the [[Audio]] element. The max value of the Envelope is set to "1" to make the Envelope control the gain value between 0 - 1. The trig attribute is set to "MIDI:NoteOn" to make the Envelope trig the attack and decay on any MIDI:NoteOn event and wait on the sustain level until a MIDI:NoteOff is happening. Trig and stop events can be received from MIDI, OSC, HTML elements with data-waxml-[eventName]-trig/play/stop or from Javascript using the syntax waxml.trig([eventName]).
+
 ## Attributes:
 
 ### ADSR
@@ -29,19 +43,6 @@ Can be set to "legato" in order to work with MIDI NoteOn or Computer Keyboard ev
 ### Delay
 There is also a way of specifying a delay after trig is called. One useful posibility for this is to let a gesture (with i.e. relX and relY) be used for some properties in real time and some with a delay causing a echo effect for the actual gesture but the audio data is possibly changed in different ways the first and the second time. See [[Parameters]]
 
-
-```XML
-<?xml version="1.0" encoding="UTF-8"?>
-<Audio version="1.0" timeUnit="ms">
-  <Envelope name="env1" ADSR="10 100 40 100" max="1" trig="MIDI:NoteOn" stop="MIDI:NoteOff" />
-
-  <OscillatorNode output="next" />
-  <GainNode gain="$env1 />
-
-</Audio>
-```
-This example shows an [[OscillatorNode|https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode]] connected through a [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]] whose output is connected to the [[Audio]] main output.
-The [[gain|https://developer.mozilla.org/en-US/docs/Web/API/GainNode/gain]] property of the [[GainNode|https://developer.mozilla.org/en-US/docs/Web/API/GainNode]] is controlled by the Envelope. The Envelopes ADSR attribute values are set using milliseconds because it inherits the "timeUnit" attribute from the [[Audio]] element. The max value of the Envelope is set to "1" to make the Envelope control the gain value between 0 - 1. The trig attribute is set to "MIDI:NoteOn" to make the Envelope trig the attack and decay on any MIDI:NoteOn event and wait on the sustain level until a MIDI:NoteOff is happening. Trig and stop events can be received from MIDI, OSC, HTML elements with data-waxml-[eventName]-trig/play/stop or from Javascript using the syntax waxml.trig([eventName]).
 
 ### HTML attributes example:
 HTML:
