@@ -1,4 +1,4 @@
-The Envelope element acts as a typical [[Envelope|https://en.wikipedia.org/wiki/Envelope_(music)]] in a synthesizer. Currently it supports the standard ADSR parameters. It has to be placed INSIDE a [[parameter|Parameters]] to make sense. It has the following attributes:
+The Envelope element acts as a typical [[Envelope|https://en.wikipedia.org/wiki/Envelope_(music)]] in a synthesizer. Currently it supports the standard ADSR parameters. It has to be placed INSIDE a [[parameter|Parameter Mapping]] to make sense. It has the following attributes:
 
 
 ```XML
