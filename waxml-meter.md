@@ -21,13 +21,13 @@ The <waxml-meter> Custom Element provides tools for building visual displays for
 
 ## Oscilloscope
 
-<img src="https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/master/wiki/img/oscilloscope.png" title="Loudness meter" width="400" height="auto" />
+<img src="https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/master/wiki/img/oscilloscope.png" title="Oscilloscope" width="400" height="auto" />
 
 ### Attributes:
 * colors: comma-separated list of CSS color values for the zero-line and the waveform e.g. "#ccc, yellow"
 
 ## FFT
-<img src="https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/master/wiki/img/fft.png" title="Loudness meter" width="400" height="auto" />
+<img src="https://raw.githubusercontent.com/hanslindetorp/WebAudioXML/master/wiki/img/fft.png" title="FFT display" width="400" height="auto" />
 
 
 ### Attributes:
