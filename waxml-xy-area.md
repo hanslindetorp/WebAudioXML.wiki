@@ -5,7 +5,7 @@ The <waxml-xy-area> element can have the following attributes:
 * border settings: CSS border properties
 * width: width in pixels
 * height: height in pixels
-* type: square or circle
+* type: "square" or "circle"
 * columns: number of columns
 * rows: number of rows
 * grid-color: CSS color for grid color
