@@ -35,7 +35,7 @@
 ### HTML CustomElements
 * [[waxml-xy-area]]
 * [[waxml-xy-handle]]
-* [[waxml-display]]
+* [[waxml-meter]]
 * [[waxml-midi-controller]]
 ### Interaction
 * [[Start and Stop]]
