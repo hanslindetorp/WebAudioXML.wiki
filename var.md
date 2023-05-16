@@ -26,4 +26,4 @@ The following example shows how to use a single slider to fade between extra bas
 </Audio>  
 ```
 
-Please read more about the possibilities with the var object here: [[ParameterMapping]].
+Please read more about the possibilities with the var object here: [[Parameter Mapping]].
