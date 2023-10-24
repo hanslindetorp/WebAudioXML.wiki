@@ -1,1 +1,0 @@
-Please refer to the [[Pointer]] object for all mouse interactions.
