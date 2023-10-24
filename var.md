@@ -1,6 +1,6 @@
-The `<var>` element does not route or generate any audio signal. Instead, it is used as a container and mapper of an external controller variable. Let's say you have a HTML-slider generating a value ranging from 0 to 100 and you want the slider to control different audio parameters differently. Then the `<var>` element is the solution.
+The `<var>` element does not route or generate any audio signal. Instead, it is used as a container and mapper of an external controller variable. Let's say you have a HTML-slider generating a value ranging from 0 to 100 and you want the slider to control different audio parameters differently. Then the `<var>` element is the solution. Every `<var>`element must have the attributes "name", "default" and "value" (another value possibly set by Javascript or the HTML integration attribute syntax). 
 
-The following code shows how a slider sets the variable "slider_value" and how two BiquadFilterNodes respond differently to the value using two intermediate `<var>` elements with different mapping settings. Please read more about the possibilities here: [[Parameter Mapping]].
+The following code shows how a slider sets the variable "slider_value" and how two BiquadFilterNodes respond differently to the value using two intermediate `<var>` elements with different mapping settings. See below for more possibilities.
 
 The following example shows how to use a single slider to fade between extra bass and less treble (by moving the slider to the left) or extra treble and less bass (by moving the slider to the right).
 
@@ -14,17 +14,19 @@ The following example shows how to use a single slider to fade between extra bas
 <?xml version="1.0" encoding="UTF-8"?>
 <Audio version="1.0">
 
-    <var name="slider_value" value="0"></var>
     <var name="eq_low" value="$slider_value" mapin="0,100" mapout="3,-12" convert="dB->power"></var>
     <var name="eq_high" value="$slider_value" mapin="0,100" mapout="-12,3" convert="dB->power"></var>
 
-    <Chain id="EQ">
+    <Chain>
+        <OscillatorNode type="sawtooth" />
         <BiquadFilterNode type="lowshelf" frequency="300" gain="$eq_low" />
         <BiquadFilterNode type="highshelf" frequency="2000" gain="$eq_high" />
     </Chain>
 
 </Audio>  
 ```
+
+In order to transform the value from a controller (like the mouse, a sensor, statistical data or any other data source), in a more complex way, there are several attributes to use:
 
 ### mapin
 The "mapin" attribute typically contains two or more values (separated by comma, semicolon or space). The basic function is to specify one "min" value and one "max" value for the incoming variable. This is the foundation for the mapping process. Those two values are used to map the incoming variable to a "minOut" and "maxOut" value and to be interpolated for any value in between. If multiple values are used, it's possible to design a complex curve as the relationship between the incoming and outgoing value. 
@@ -62,7 +64,7 @@ The following preset curves are available:
 * easeOutElastic
 * easeInOutElastic
 
-See graphical display of different easing functions: https://easings.net/
+See a graphical display of different easing functions: https://easings.net/
 
 There is also a possibility to specify a custom javascript expression to define the curve. Please note that the incoming value shall be named "x" and can be a value between 0 and 1. The expression shall return a value between 0 and 1. The following example generates an exponential curve similar to the preset function "easeInQuad":
 
@@ -71,7 +73,7 @@ curve="Math.pow(x, 2)"
 ```
 
 ### steps
-After the mapping process has taken place (meaning the value is now between the minimum and maximum mapout values) the value can be snapped to list of values (separated by comma, semicolon or space). It was originally created to snap a linear MIDI note value to a predefined scale but can be used to snap any value to a defined pattern. This is done by specifying a scale with comma or space separated numbers. The scale is repeated as a pattern between the minimum and maximum mapout values. The last number defines the modulus value for the pattern (e.g. the "octave" for a normal musical scale).
+After the mapping process has taken place (meaning the value is now between the minimum and maximum mapout values) the value can be snapped to list of values (separated by comma, semicolon or space). It was originally created to snap a linear value to a predefined MIDI note scale but can be used to snap any value to a defined pattern. This is done by specifying a scale with comma or space separated numbers. The scale is repeated as a pattern between the minimum and maximum mapout values. The last number defines the modulus value for the pattern (e.g. the "octave" for a normal musical scale).
 
 ex. 
 
@@ -85,7 +87,7 @@ In this example incoming values between 0 and 100 will be mapped to a value betw
 <var name="noteNr" follow="relX" mapin="0 100" mapout="60 84" steps="0 2 4 5 7 9 11 12"></var>
 ```
 
-It's possible to define different steps for different map regions (e.g. one pattern between the first and second mapin values and another steps pattern between the second and third mapin values). For multiple steps you have to use a strict bracket and comma based syntax like this:
+It's possible to define different steps for different interpolation regions (e.g. one pattern between the first and second mapin values and another pattern between the second and third mapin values). For multiple step patterns you have to use a strict bracket and comma-based syntax like this:
 
 ex. multiple step patterns:
 
@@ -104,4 +106,4 @@ Multiple functions (for converting different input ranges differently) MUST be s
 convert="440 * Math.pow(2, (x - 69) / 12)"
 ```
 
-The output of the convert function is finally stored in the parameter or variable object. If the parameter is an audio parameter, the value will be set immediately.
+The output of the convert function is finally stored in the parameter or variable object that can be used for any numeric attribute of an element.
