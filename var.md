@@ -1,12 +1,12 @@
 The <var> element does not route or generate any audio signal. Instead it is used as a container and mapper of an external controller variable. Let's say you have a HTML-slider generating a value ranging from 0 to 100 and you want the slider to control different audio parameters differently. Then the <var> element is the solution.
 
-The following code shows how a slider sets the variable "slider_value" and how two BiquadFilterNodes respond differently to the value by using two intermediate <var> elements with different mapping settings. Please read more about the possibilities here: [[ParameterMapping]].
+The following code shows how a slider sets the variable "slider_value" and how two BiquadFilterNodes respond differently to the value by using two intermediate <var> elements with different mapping settings. Please read more about the possibilities here: [[Parameter Mapping]].
 
 The following example shows how to use a single slider to fade between extra bass and less treble (by moving the slider to the left) or extra treble and less bass (by moving the slider to the right).
 
 ### HTML:
 ```HTML
-<input type="range" value="0" min="0" max="100" data-waxml-target="$slider_value" />
+<input type="range" value="0" min="0" max="100" data-waxml-input-set="$slider_value=this.value" />
 ```
 
 ### XML:
