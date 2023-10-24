@@ -41,7 +41,6 @@
 ### Interaction
 * [[HTML attributes]]
 * [[Trig and Stop]]
-* [[Delay]]
 * [[Pointer]]
 * [[Mouse]]
 * [[Touch]]
