@@ -22,7 +22,7 @@ MIDI:PitchBend
 This example shows how an [[envelope|Envelope]] can be triggered via noteOn and stopped via noteOff. Please note that Envelopes has a "mono mode" that allows it to not retrigger if MIDI notes are played legato.
 
 ```XML
-    <Envelope name="env1" start="MIDI:NoteOn" stop="MIDI:NoteOff" ADSR="0,1000,20,200" max="1000" mode="mono"/>
+    <Envelope name="env1" trig="MIDI:NoteOn" stop="MIDI:NoteOff" ADSR="0,1000,20,200" max="1000" mode="mono"/>
 ```
 
 ## Variables
