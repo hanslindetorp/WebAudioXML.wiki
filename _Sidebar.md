@@ -39,7 +39,8 @@
 * [[waxml-meter]]
 * [[waxml-midi-controller]]
 ### Interaction
-* [[Start and Stop]]
+* [[HTML attributes]]
+* [[Trig and Stop]]
 * [[Delay]]
 * [[Pointer]]
 * [[Mouse]]
