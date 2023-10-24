@@ -41,11 +41,7 @@
 ### Interaction
 * [[HTML attributes]]
 * [[Trig and Stop]]
-* [[Pointer]]
-* [[Mouse]]
-* [[Touch]]
 * [[DeviceOrientation]]
-* [[Custom|Custom Variables]]
 * [[Sequencer]]
 * [[MIDI]]
 ***
