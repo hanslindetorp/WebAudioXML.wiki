@@ -30,6 +30,7 @@ document.querySelector("#btn1").addEventListener("pointerdown", e => {
 document.querySelector("#btn1").addEventListener("pointerup", e => {
   waxml.trig("env_stop");
 });
+```
 
 ### Delay
 If you want to delay the triggering or the stopping for a certain element, you can specify the delay attribute. This makes it possible to use one trigger from javascript (or HTML attributes) but delay the responding action for different elements differently.
@@ -38,4 +39,4 @@ In this example, the event will trigger the envelope 500ms after the event occur
 
 ```XML
 <Envelope adsr="100 10 50 20" trig="env_start" delay="500" max="1" />
-
+```
