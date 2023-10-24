@@ -10,10 +10,12 @@ The following audio objects can be started and stopped using the "trig" and "sto
 
 This example shows how to connect the pointerdown and pointerup events in HTML to start and stop an envelope:
 
+#### HTML
 ```HTML
 <button id="btn1" data-waxml-pointerdown-trig="env_start" data-waxml-pointerup-trig="env_stop" />
 ````
 
+#### XML
 ```XML
 <Envelope adsr="100 10 50 20" trig="env_start" stop="env_stop" max="1" />
 ```
