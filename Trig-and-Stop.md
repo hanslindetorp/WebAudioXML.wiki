@@ -5,7 +5,7 @@ The following audio objects can be started and stopped using the "trig" and "sto
 
 * [[AudioBufferSourceNode]]
 * [[Envelope]]
-* [[[AmbientAudio]]
+* [[AmbientAudio]]
 * [[ObjectBasedAudio]]
 
 This example shows how to connect the pointerdown and pointerup events in HTML to start and stop an envelope:
