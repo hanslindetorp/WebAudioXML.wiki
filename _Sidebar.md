@@ -46,5 +46,6 @@
 * [[DeviceOrientation]]
 * [[Sequencer]]
 * [[MIDI]]
+* [[OSC]]
 ***
 * [[Javascript API]]
