@@ -21,6 +21,7 @@
 * [[Audio]]
 * [[Chain]]
 * [[Envelope]]
+* [[Event]]
 * [[include]]
 * [[Mixer]]
 * [[Noise]]
