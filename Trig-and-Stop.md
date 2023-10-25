@@ -12,7 +12,7 @@ This example shows how to connect the pointerdown and pointerup events in HTML t
 
 #### HTML
 ```HTML
-<button id="btn1" data-waxml-pointerdown-trig="env_start" data-waxml-pointerup-trig="env_stop" />
+<button id="btn1" data-waxml-pointerdown-trig="env_start" data-waxml-pointerup-trig="env_stop">Trig Envelope</button>
 ````
 
 #### XML
