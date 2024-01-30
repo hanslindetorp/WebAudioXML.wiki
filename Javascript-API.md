@@ -3,7 +3,7 @@ There are some useful methods on the global webAudioXML object that can be usefu
 ### Triggering
 It's possible to trig and stop Envelopes, GainNodes and Oscillators with an external call to webAudioXML. Use the string corresponding to the value set by the attribute `trig` and `stop` for the target XML node:
 ```
-waxml.trig(string);
+waxml.start(string);
 waxml.stop(string);
 ```
 (See a full example at [[Trig and Stop]])
@@ -19,16 +19,6 @@ Set a variable object anywhere in the configuration. This uses the querySelector
 waxml.querySelector(CCSselector).value = value;
 ```
 
-
-### Sequencer
-```javascript
-// returns the first node matching the CCS-selector string
-let audioNode = waxml.querySelector(CCSselector)
-waxml.addSequence(events, [name]) - Adds an eventList in JSON-format to WebAudioXML
-waxml.getSequence([name]) - Returns the stored Sequence Object
-waxml.play() - Plays stored sequence
-waxml.copyLastGesture() - Returns a Sequence Object with the events for last Pointer swipe
-```
 
 
 ### Retrieving WebAudioNodes
