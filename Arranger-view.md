@@ -7,4 +7,4 @@ If your Audio-element has its controls set to "true", there will be a button in 
     
 </Audio>
 ```
-![Graphical Arranger View](http://url/to/img.png)
+![Graphical Arranger View](https://github.com/hanslindetorp/WebAudioXML/blob/master/wiki/img/graphical-arranger.png)
