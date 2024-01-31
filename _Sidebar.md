@@ -50,6 +50,6 @@
 ***
 * [[Javascript API]]
 ### Graphical User Interface
-* Arranger view
-* Variable inspector
-* Mixer and snapshots
+* [[Arranger view]]
+* [[Variable inspector]]
+* [[Mixer and snapshots]]
