@@ -6,8 +6,11 @@ WebAudioXML makes it possible to build a WebAudio application with HTML and XML 
 ### DEMOs
 https://hanslindetorp.github.io/WebAudioXML/demos/
 
-### [Tutorial](https://www.youtube.com/embed/videoseries?list=PLQ9EtICrzxGrR-x6MWhTl7ci2orezvjtQ)
-[![WebAudioXML tutorials](https://img.youtube.com/vi/ZcA9O8_4LQ8/0.jpg)](https://www.youtube.com/embed/videoseries?list=PLQ9EtICrzxGrR-x6MWhTl7ci2orezvjtQ)
+### Tutorials
+https://www.youtube.com/playlist?list=PLQ9EtICrzxGrR-x6MWhTl7ci2orezvjtQ
+https://www.youtube.com/playlist?list=PLQ9EtICrzxGrSvOLUT9Ibgrd07ColSu8m
+https://www.youtube.com/playlist?list=PLQ9EtICrzxGqf97kn5OX5lpy-rIwx58qQ
+
 
 ### [Documentation](https://github.com/hanslindetorp/WebAudioXML/wiki)
 A detailed documentation covering the different elements, attributes, variable mapping and audio signal routing methods.
