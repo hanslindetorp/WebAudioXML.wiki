@@ -4,8 +4,7 @@ WebAudioXML makes it possible to build a WebAudio application with HTML and XML 
 
 
 ### DEMOs
-Basic example with a touch controlled synth:
-https://hanslindetorp.github.io/WebAudioXML/
+https://hanslindetorp.github.io/WebAudioXML/demos/
 
 ### [Tutorial](https://www.youtube.com/embed/videoseries?list=PLQ9EtICrzxGrR-x6MWhTl7ci2orezvjtQ)
 [![WebAudioXML tutorials](https://img.youtube.com/vi/ZcA9O8_4LQ8/0.jpg)](https://www.youtube.com/embed/videoseries?list=PLQ9EtICrzxGrR-x6MWhTl7ci2orezvjtQ)
