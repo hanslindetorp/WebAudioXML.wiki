@@ -1,6 +1,6 @@
-# WebAudioXML v1.0
-WebAudioXML makes it possible to build a WebAudio application with HTML and XML without writing a single line of javascript. It aims at making it easy to get started with WebAudio and also contributes with a syntax that gives a clear overview of the audio connections and configurations.
-
+# WebAudioXML
+### Web Audio Made Easy
+WebAudioXML is a plugin that helps content creators without any programming experience to prototype web audio applications with ease. It reduces the time spent on development radically compared to traditional technologies and distributes to all smartphones, tablets, and computers through a single web page.
 
 
 ### DEMOs
