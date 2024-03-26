@@ -7,7 +7,7 @@ The Send element acts as send bus in a mixer. It is typically placed within a [[
   <Chain class="delay">
     <DelayNode delayTime="500" maxDelayTime="2000"></DelayNode>
     <GainNode gain="-3dB"></GainNode>
-    <Send output=".delay"></Send>
+    <Send outputbus=".delay"></Send>
   </Chain>
 </Audio>
 ```
