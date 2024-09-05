@@ -39,6 +39,8 @@
 * [[waxml-xy-handle]]
 * [[waxml-meter]]
 * [[waxml-midi-controller]]
+### Music Structure
+* [iMusic](https://github.com/hanslindetorp/iMusicXML/wiki)
 ### Interaction
 * [[HTML attributes]]
 * [[Trig and Stop]]
