@@ -41,7 +41,6 @@
 * [[waxml-midi-controller]]
 ### Music Structure
 * [iMusic](https://github.com/hanslindetorp/iMusicXML/wiki)
-
 * [Getting Started](https://github.com/hanslindetorp/iMusicXML/wiki/Getting-Started)
 * [Arrangements](https://github.com/hanslindetorp/iMusicXML/wiki/Arrangements)
 * [Tracks](https://github.com/hanslindetorp/iMusicXML/wiki/Tracks)
