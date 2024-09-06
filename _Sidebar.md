@@ -41,6 +41,17 @@
 * [[waxml-midi-controller]]
 ### Music Structure
 * [iMusic](https://github.com/hanslindetorp/iMusicXML/wiki)
+
+* [Getting Started](https://github.com/hanslindetorp/iMusicXML/wiki/Getting-Started)
+* [Arrangements](https://github.com/hanslindetorp/iMusicXML/wiki/Arrangements)
+* [Tracks](https://github.com/hanslindetorp/iMusicXML/wiki/Tracks)
+* [Regions](https://github.com/hanslindetorp/iMusicXML/wiki/Regions)
+* [Motifs](https://github.com/hanslindetorp/iMusicXML/wiki/Motifs)
+* [Leadins](https://github.com/hanslindetorp/iMusicXML/wiki/Leadins)
+* [Options](https://github.com/hanslindetorp/iMusicXML/wiki/Options)
+* [Voice](https://github.com/hanslindetorp/iMusicXML/wiki/Voice)
+* [Properties](https://github.com/hanslindetorp/iMusicXML/wiki/Properties)
+
 ### Interaction
 * [[HTML attributes]]
 * [[Trig and Stop]]
