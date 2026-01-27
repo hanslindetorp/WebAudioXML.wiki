@@ -16,7 +16,7 @@ The DynamicsCompressorNode interface provides a compression effect, which lowers
 <Audio version="1.0" timeUnit="ms" interactionArea="#touchArea" gain="-10dB">
   <Chain>
     <AudioBufferSourceNode loop="true" src="loop.mp3" trig="pointer"></AudioBufferSourceNode>
-    <DynamicsCompressorNode ratio="20" threshold="-40"></DynamicsCompressorNode>
+    <DynamicsCompressorNode ratio="3" threshold="-30"></DynamicsCompressorNode>
   </Chain>
 </Audio>
 ````
